@@ -1,0 +1,404 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.3" xml:lang="en-US">
+  <compounddef id="classdpp_1_1thread__safe__unordered__map" kind="class" language="C++" prot="public">
+    <compoundname>dpp::thread_safe_unordered_map</compoundname>
+    <basecompoundref refid="classstd_1_1unordered__map_3_01_key_00_01_t_00_01std_1_1hash_3_01_key_01_4_00_01std_1_1equal__to723bac07bce963ebee9a1066ece44a10" prot="public" virt="non-virtual">std::unordered_map&lt; Key, T, std::hash&lt; Key &gt;, std::equal_to&lt; Key &gt;, std::allocator&lt; std::pair&lt; const Key, T &gt; &gt; &gt;</basecompoundref>
+    <includes local="no">thread_safe_unordered_map.h</includes>
+    <templateparamlist>
+      <param>
+        <type>typename Key</type>
+      </param>
+      <param>
+        <type>typename T</type>
+      </param>
+      <param>
+        <type>typename Hash</type>
+        <defval>std::hash&lt;Key&gt;</defval>
+      </param>
+      <param>
+        <type>typename KeyEqual</type>
+        <defval>std::equal_to&lt;Key&gt;</defval>
+      </param>
+      <param>
+        <type>typename Allocator</type>
+        <defval>std::allocator&lt;std::pair&lt;const Key, T&gt;&gt;</defval>
+      </param>
+    </templateparamlist>
+      <sectiondef kind="private-type">
+      <memberdef kind="typedef" id="classdpp_1_1thread__safe__unordered__map_1aa387654fe99842b2ca1d9c23b5cdb54b" prot="private" static="no">
+        <type>std::unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;</type>
+        <definition>using dpp::thread_safe_unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;::base =  std::unordered_map&lt;Key, T, Hash, KeyEqual, Allocator&gt;</definition>
+        <argsstring></argsstring>
+        <name>base</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/thread_safe_unordered_map.h" line="28" column="5" bodyfile="include/dpp/thread_safe_unordered_map.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classdpp_1_1thread__safe__unordered__map_1a53785a4a80468c26a335993b025050e3" prot="private" static="no" mutable="yes">
+        <type>std::shared_mutex</type>
+        <definition>std::shared_mutex dpp::thread_safe_unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;::mutex</definition>
+        <argsstring></argsstring>
+        <name>mutex</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/thread_safe_unordered_map.h" line="29" column="31" bodyfile="include/dpp/thread_safe_unordered_map.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="classdpp_1_1thread__safe__unordered__map_1abbfbd0f4107e1d1179ed18b9310091fd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>dpp::thread_safe_unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;::thread_safe_unordered_map</definition>
+        <argsstring>()=default</argsstring>
+        <name>thread_safe_unordered_map</name>
+        <briefdescription>
+<para>Construct an empty thread-safe unordered map. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/thread_safe_unordered_map.h" line="37" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="classdpp_1_1thread__safe__unordered__map_1a8c82786fc05fa632a43e5a8d69ff6c4c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>dpp::thread_safe_unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;::thread_safe_unordered_map</definition>
+        <argsstring>(const thread_safe_unordered_map &amp;other)</argsstring>
+        <name>thread_safe_unordered_map</name>
+        <param>
+          <type>const <ref refid="classdpp_1_1thread__safe__unordered__map" kindref="compound">thread_safe_unordered_map</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+<para>Copy construct a thread-safe unordered map. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>other</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Map to copy </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/thread_safe_unordered_map.h" line="43" column="5" bodyfile="include/dpp/thread_safe_unordered_map.h" bodystart="43" bodyend="43"/>
+      </memberdef>
+      <memberdef kind="function" id="classdpp_1_1thread__safe__unordered__map_1ae10c86370654ade96764e0ad303a49b7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>dpp::thread_safe_unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;::thread_safe_unordered_map</definition>
+        <argsstring>(thread_safe_unordered_map &amp;&amp;other)</argsstring>
+        <name>thread_safe_unordered_map</name>
+        <param>
+          <type><ref refid="classdpp_1_1thread__safe__unordered__map" kindref="compound">thread_safe_unordered_map</ref> &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+<para>Move construct a thread-safe unordered map. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>other</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Map to move from </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/thread_safe_unordered_map.h" line="49" column="5" bodyfile="include/dpp/thread_safe_unordered_map.h" bodystart="49" bodyend="49"/>
+      </memberdef>
+      <memberdef kind="function" id="classdpp_1_1thread__safe__unordered__map_1aab6f10eae86b690902c98ae0bb6b1508" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::optional&lt; T &gt;</type>
+        <definition>std::optional&lt; T &gt; dpp::thread_safe_unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;::get</definition>
+        <argsstring>(const Key &amp;key) const</argsstring>
+        <name>get</name>
+        <param>
+          <type>const Key &amp;</type>
+          <declname>key</declname>
+        </param>
+        <briefdescription>
+<para>Safely retrieve a copy of a value by key. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns a snapshot of the mapped value while holding a shared lock. Modifying the returned value does not modify the map.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>key</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Key to look up </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A copy of the value, or std::nullopt if the key does not exist </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/thread_safe_unordered_map.h" line="102" column="19" bodyfile="include/dpp/thread_safe_unordered_map.h" bodystart="102" bodyend="109"/>
+      </memberdef>
+      <memberdef kind="function" id="classdpp_1_1thread__safe__unordered__map_1a5666950f70ecc1ec41678d2bfadc0859" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classdpp_1_1thread__safe__unordered__map" kindref="compound">thread_safe_unordered_map</ref> &amp;</type>
+        <definition>thread_safe_unordered_map &amp; dpp::thread_safe_unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;::operator=</definition>
+        <argsstring>(const thread_safe_unordered_map &amp;other)</argsstring>
+        <name>operator=</name>
+        <param>
+          <type>const <ref refid="classdpp_1_1thread__safe__unordered__map" kindref="compound">thread_safe_unordered_map</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+<para>Copy assign a thread-safe unordered map. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>other</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Map to copy </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Reference to this map </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/thread_safe_unordered_map.h" line="56" column="31" bodyfile="include/dpp/thread_safe_unordered_map.h" bodystart="56" bodyend="64"/>
+      </memberdef>
+      <memberdef kind="function" id="classdpp_1_1thread__safe__unordered__map_1a5e85d2c3dbaed2b241674b8f20f4da52" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classdpp_1_1thread__safe__unordered__map" kindref="compound">thread_safe_unordered_map</ref> &amp;</type>
+        <definition>thread_safe_unordered_map &amp; dpp::thread_safe_unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;::operator=</definition>
+        <argsstring>(thread_safe_unordered_map &amp;&amp;other)</argsstring>
+        <name>operator=</name>
+        <param>
+          <type><ref refid="classdpp_1_1thread__safe__unordered__map" kindref="compound">thread_safe_unordered_map</ref> &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+<para>Move assign a thread-safe unordered map. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>other</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Map to move from </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Reference to this map </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/thread_safe_unordered_map.h" line="71" column="31" bodyfile="include/dpp/thread_safe_unordered_map.h" bodystart="71" bodyend="77"/>
+      </memberdef>
+      <memberdef kind="function" id="classdpp_1_1thread__safe__unordered__map_1a2a4195b45744faa94fac939945866115" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename F</type>
+          </param>
+        </templateparamlist>
+        <type>decltype(auto)</type>
+        <definition>decltype(auto) dpp::thread_safe_unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;::read</definition>
+        <argsstring>(F &amp;&amp;fn) const</argsstring>
+        <name>read</name>
+        <param>
+          <type>F &amp;&amp;</type>
+          <declname>fn</declname>
+        </param>
+        <briefdescription>
+<para>Safely access the map for reading. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Allows concurrent readers while preventing modification. Do not retain references or iterators beyond the callback.</para>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>F</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Callable type </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>fn</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Function receiving a const reference to the map </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The result of the callable </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/thread_safe_unordered_map.h" line="89" column="14" bodyfile="include/dpp/thread_safe_unordered_map.h" bodystart="89" bodyend="92"/>
+      </memberdef>
+      <memberdef kind="function" id="classdpp_1_1thread__safe__unordered__map_1ab84208ae0cb7e5d81ff7b53e7697fc0e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename F</type>
+          </param>
+        </templateparamlist>
+        <type>decltype(auto)</type>
+        <definition>decltype(auto) dpp::thread_safe_unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;::write</definition>
+        <argsstring>(F &amp;&amp;fn)</argsstring>
+        <name>write</name>
+        <param>
+          <type>F &amp;&amp;</type>
+          <declname>fn</declname>
+        </param>
+        <briefdescription>
+<para>Safely access the map for modification. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Provides exclusive access for compound operations. Do not dispatch events, queue work or invoke user callbacks while holding the lock.</para>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>F</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Callable type </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>fn</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Function receiving a mutable reference to the map </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The result of the callable </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/thread_safe_unordered_map.h" line="122" column="14" bodyfile="include/dpp/thread_safe_unordered_map.h" bodystart="122" bodyend="125"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+<para>An unordered map supporting synchronised access from multiple threads. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Intended for shared mutable caches where concurrent reads and writes would otherwise cause data races and undefined behaviour.</para>
+<para>Inherits from std::unordered_map for API compatibility. Inherited methods are not individually thread-safe; callers must use <ref refid="classdpp_1_1thread__safe__unordered__map_1a2a4195b45744faa94fac939945866115" kindref="member">read()</ref> or <ref refid="classdpp_1_1thread__safe__unordered__map_1ab84208ae0cb7e5d81ff7b53e7697fc0e" kindref="member">write()</ref> when accessing the map concurrently.</para>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>Key</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Key type </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Mapped value type </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>Hash</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Hash function </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>KeyEqual</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Key comparison function </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>Allocator</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Allocator type </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>dpp::thread_safe_unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;</label>
+        <link refid="classdpp_1_1thread__safe__unordered__map"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>std::unordered_map&lt; Key, T, std::hash&lt;Key&gt; , std::equal_to&lt;Key&gt; , std::allocator&lt;std::pair&lt;const Key, T&gt;&gt;  &gt;</label>
+        <link refid="classstd_1_1unordered__map_3_01_key_00_01_t_00_01std_1_1hash_3_01_key_01_4_00_01std_1_1equal__to723bac07bce963ebee9a1066ece44a10"/>
+      </node>
+      <node id="3">
+        <label>dpp::thread_safe_unordered_map&lt; snowflake, guild_member &gt;</label>
+        <link refid="classdpp_1_1thread__safe__unordered__map"/>
+        <childnode refid="1" relation="template-instance">
+          <edgelabel>&lt; snowflake, guild_member &gt;</edgelabel>
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>dpp::thread_safe_unordered_map&lt; Key, T, Hash, KeyEqual, Allocator &gt;</label>
+        <link refid="classdpp_1_1thread__safe__unordered__map"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>std::unordered_map&lt; Key, T, std::hash&lt;Key&gt; , std::equal_to&lt;Key&gt; , std::allocator&lt;std::pair&lt;const Key, T&gt;&gt;  &gt;</label>
+        <link refid="classstd_1_1unordered__map_3_01_key_00_01_t_00_01std_1_1hash_3_01_key_01_4_00_01std_1_1equal__to723bac07bce963ebee9a1066ece44a10"/>
+      </node>
+    </collaborationgraph>
+    <location file="include/dpp/thread_safe_unordered_map.h" line="27" column="1" bodyfile="include/dpp/thread_safe_unordered_map.h" bodystart="27" bodyend="126"/>
+    <listofallmembers>
+      <member refid="classdpp_1_1thread__safe__unordered__map_1aa387654fe99842b2ca1d9c23b5cdb54b" prot="private" virt="non-virtual"><scope>dpp::thread_safe_unordered_map</scope><name>base</name></member>
+      <member refid="classdpp_1_1thread__safe__unordered__map_1aab6f10eae86b690902c98ae0bb6b1508" prot="public" virt="non-virtual"><scope>dpp::thread_safe_unordered_map</scope><name>get</name></member>
+      <member refid="classdpp_1_1thread__safe__unordered__map_1a53785a4a80468c26a335993b025050e3" prot="private" virt="non-virtual"><scope>dpp::thread_safe_unordered_map</scope><name>mutex</name></member>
+      <member refid="classdpp_1_1thread__safe__unordered__map_1a5666950f70ecc1ec41678d2bfadc0859" prot="public" virt="non-virtual"><scope>dpp::thread_safe_unordered_map</scope><name>operator=</name></member>
+      <member refid="classdpp_1_1thread__safe__unordered__map_1a5e85d2c3dbaed2b241674b8f20f4da52" prot="public" virt="non-virtual"><scope>dpp::thread_safe_unordered_map</scope><name>operator=</name></member>
+      <member refid="classdpp_1_1thread__safe__unordered__map_1a2a4195b45744faa94fac939945866115" prot="public" virt="non-virtual"><scope>dpp::thread_safe_unordered_map</scope><name>read</name></member>
+      <member refid="classdpp_1_1thread__safe__unordered__map_1abbfbd0f4107e1d1179ed18b9310091fd" prot="public" virt="non-virtual"><scope>dpp::thread_safe_unordered_map</scope><name>thread_safe_unordered_map</name></member>
+      <member refid="classdpp_1_1thread__safe__unordered__map_1a8c82786fc05fa632a43e5a8d69ff6c4c" prot="public" virt="non-virtual"><scope>dpp::thread_safe_unordered_map</scope><name>thread_safe_unordered_map</name></member>
+      <member refid="classdpp_1_1thread__safe__unordered__map_1ae10c86370654ade96764e0ad303a49b7" prot="public" virt="non-virtual"><scope>dpp::thread_safe_unordered_map</scope><name>thread_safe_unordered_map</name></member>
+      <member refid="classdpp_1_1thread__safe__unordered__map_1ab84208ae0cb7e5d81ff7b53e7697fc0e" prot="public" virt="non-virtual"><scope>dpp::thread_safe_unordered_map</scope><name>write</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

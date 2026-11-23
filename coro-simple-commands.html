@@ -223,8 +223,9 @@ I heard you liked tasks</h3>
 <div class="line">                dpp::guild *guild = dpp::find_guild(event.command.guild_id);</div>
 <div class="line">                if (guild) {</div>
 <div class="line">                    <span class="comment">// Look in guild&#39;s member cache</span></div>
-<div class="line">                    if (auto member = guild-&gt;members.find(user_id); member != guild-&gt;members.end()) {</div>
-<div class="line">                        co_return member-&gt;second;</div>
+<div class="line">                    auto member = guild-&gt;members.get(user_id);</div>
+<div class="line">                    if (member) {</div>
+<div class="line">                        co_return *member;</div>
 <div class="line">                    }</div>
 <div class="line">                }</div>
 <div class="line">                <span class="comment">// Finally if everything else failed, request API</span></div>

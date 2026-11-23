@@ -21,11 +21,13 @@ var searchData=
   ['thread_5fpool_18',['thread_pool',['../structdpp_1_1thread__pool.html',1,'dpp']]],
   ['thread_5fpool_5ftask_19',['thread_pool_task',['../structdpp_1_1thread__pool__task.html',1,'dpp']]],
   ['thread_5fpool_5ftask_5fcomparator_20',['thread_pool_task_comparator',['../structdpp_1_1thread__pool__task__comparator.html',1,'dpp']]],
-  ['thread_5fupdate_21',['thread_update',['../classdpp_1_1events_1_1thread__update.html',1,'dpp::events']]],
-  ['thread_5fupdate_5ft_22',['thread_update_t',['../structdpp_1_1thread__update__t.html',1,'dpp']]],
-  ['timed_5flistener_23',['timed_listener',['../classdpp_1_1timed__listener.html',1,'dpp']]],
-  ['timer_5fcomparator_24',['timer_comparator',['../structdpp_1_1timer__comparator.html',1,'dpp']]],
-  ['timer_5ft_25',['timer_t',['../structdpp_1_1timer__t.html',1,'dpp']]],
-  ['typing_5fstart_26',['typing_start',['../classdpp_1_1events_1_1typing__start.html',1,'dpp::events']]],
-  ['typing_5fstart_5ft_27',['typing_start_t',['../structdpp_1_1typing__start__t.html',1,'dpp']]]
+  ['thread_5fsafe_5funordered_5fmap_21',['thread_safe_unordered_map',['../classdpp_1_1thread__safe__unordered__map.html',1,'dpp']]],
+  ['thread_5fsafe_5funordered_5fmap_3c_20snowflake_2c_20guild_5fmember_20_3e_22',['thread_safe_unordered_map&lt; snowflake, guild_member &gt;',['../classdpp_1_1thread__safe__unordered__map.html',1,'dpp']]],
+  ['thread_5fupdate_23',['thread_update',['../classdpp_1_1events_1_1thread__update.html',1,'dpp::events']]],
+  ['thread_5fupdate_5ft_24',['thread_update_t',['../structdpp_1_1thread__update__t.html',1,'dpp']]],
+  ['timed_5flistener_25',['timed_listener',['../classdpp_1_1timed__listener.html',1,'dpp']]],
+  ['timer_5fcomparator_26',['timer_comparator',['../structdpp_1_1timer__comparator.html',1,'dpp']]],
+  ['timer_5ft_27',['timer_t',['../structdpp_1_1timer__t.html',1,'dpp']]],
+  ['typing_5fstart_28',['typing_start',['../classdpp_1_1events_1_1typing__start.html',1,'dpp::events']]],
+  ['typing_5fstart_5ft_29',['typing_start_t',['../structdpp_1_1typing__start__t.html',1,'dpp']]]
 ];

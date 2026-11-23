@@ -354,6 +354,7 @@ var annotated_dup =
       [ "thread_pool", "structdpp_1_1thread__pool.html", "structdpp_1_1thread__pool" ],
       [ "thread_pool_task", "structdpp_1_1thread__pool__task.html", "structdpp_1_1thread__pool__task" ],
       [ "thread_pool_task_comparator", "structdpp_1_1thread__pool__task__comparator.html", "structdpp_1_1thread__pool__task__comparator" ],
+      [ "thread_safe_unordered_map", "classdpp_1_1thread__safe__unordered__map.html", "classdpp_1_1thread__safe__unordered__map" ],
       [ "thread_update_t", "structdpp_1_1thread__update__t.html", "structdpp_1_1thread__update__t" ],
       [ "timed_listener", "classdpp_1_1timed__listener.html", "classdpp_1_1timed__listener" ],
       [ "timer_comparator", "structdpp_1_1timer__comparator.html", "structdpp_1_1timer__comparator" ],

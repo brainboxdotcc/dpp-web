@@ -542,6 +542,12 @@ var hierarchy =
     [ "dpp::timed_listener< attached_event, listening_function >", "classdpp_1_1timed__listener.html", null ],
     [ "dpp::timer_comparator", "structdpp_1_1timer__comparator.html", null ],
     [ "dpp::timer_t", "structdpp_1_1timer__t.html", null ],
+    [ "std::unordered_map< Key, T, std::hash< Key >, std::equal_to< Key >, std::allocator< std::pair< const Key, T > > >", "classstd_1_1unordered__map_3_01_key_00_01_t_00_01std_1_1hash_3_01_key_01_4_00_01std_1_1equal__to723bac07bce963ebee9a1066ece44a10.html", [
+      [ "dpp::thread_safe_unordered_map< Key, T, Hash, KeyEqual, Allocator >", "classdpp_1_1thread__safe__unordered__map.html", null ]
+    ] ],
+    [ "std::unordered_map< snowflake, guild_member, std::hash< snowflake >, std::equal_to< snowflake >, std::allocator< std::pair< const snowflake, guild_member > > >", null, [
+      [ "dpp::thread_safe_unordered_map< snowflake, guild_member >", "classdpp_1_1thread__safe__unordered__map.html", null ]
+    ] ],
     [ "dpp::utility::uptime", "structdpp_1_1utility_1_1uptime.html", null ],
     [ "dpp::voice_out_packet", "structdpp_1_1voice__out__packet.html", null ],
     [ "dpp::when_any< Args >", "classdpp_1_1when__any.html", null ],
