@@ -1,5 +1,6 @@
 var NAVTREEINDEX79 =
 {
+"structdpp_1_1voice__buffer__send__t.html#ae250d3a1ee0ad2e90ad075e1aead5478":[11,0,0,250,3],
 "structdpp_1_1voice__channel__effect__send__t.html":[11,0,0,252],
 "structdpp_1_1voice__channel__effect__send__t.html":[9,0,0,258],
 "structdpp_1_1voice__channel__effect__send__t.html#a143ee2c836c05740204e3d90f26d148b":[11,0,0,252,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX79 =
 "structdpp_1_1voice__server__update__t.html#a23789c0e52f60835f298064e01993446":[9,0,0,266,13],
 "structdpp_1_1voice__server__update__t.html#a2500c6d9987fbfc509fd0a960b1968e9":[9,0,0,266,9],
 "structdpp_1_1voice__server__update__t.html#a2500c6d9987fbfc509fd0a960b1968e9":[11,0,0,260,9],
-"structdpp_1_1voice__server__update__t.html#a2d4777d1049d31ed943ecebfa2de7db9":[9,0,0,266,15],
-"structdpp_1_1voice__server__update__t.html#a2d4777d1049d31ed943ecebfa2de7db9":[11,0,0,260,15]
+"structdpp_1_1voice__server__update__t.html#a2d4777d1049d31ed943ecebfa2de7db9":[9,0,0,266,15]
 };

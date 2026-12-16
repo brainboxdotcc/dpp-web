@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"structdpp_1_1guild__scheduled__event__update__t.html#a4645c2cc7dfe1def0b936d5726f7b8db":[9,0,0,127,10],
 "structdpp_1_1guild__scheduled__event__update__t.html#a54af3a0990fe041d4f5e8ad897367f7f":[9,0,0,127,0],
 "structdpp_1_1guild__scheduled__event__update__t.html#a54af3a0990fe041d4f5e8ad897367f7f":[11,0,0,121,0],
 "structdpp_1_1guild__scheduled__event__update__t.html#a5afbcd36109734ad0fca14ec848b73b7":[11,0,0,121,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "structdpp_1_1integration__app.html#a7a5531daeeecde3267891e637b2a318f":[11,0,0,135,0],
 "structdpp_1_1integration__app.html#a92df22fb3f2784477db558ba63b58c64":[11,0,0,135,4],
 "structdpp_1_1integration__app.html#a92df22fb3f2784477db558ba63b58c64":[9,0,0,141,4],
-"structdpp_1_1integration__app.html#afc7ebe781a26ce63ce5be61c5eca8c9f":[11,0,0,135,2],
-"structdpp_1_1integration__app.html#afc7ebe781a26ce63ce5be61c5eca8c9f":[9,0,0,141,2]
+"structdpp_1_1integration__app.html#afc7ebe781a26ce63ce5be61c5eca8c9f":[11,0,0,135,2]
 };

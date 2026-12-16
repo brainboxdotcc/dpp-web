@@ -1,5 +1,6 @@
 var NAVTREEINDEX32 =
 {
+"namespacedpp_1_1detail_1_1task.html#ae4957e39d00220ebdbf911e94cfa1a8b":[9,0,0,4,6,4],
 "namespacedpp_1_1detail_1_1when__any.html":[9,0,0,4,7],
 "namespacedpp_1_1detail_1_1when__any.html#a043b0c9a08845157bff81054d2c7f532":[9,0,0,4,7,7],
 "namespacedpp_1_1detail_1_1when__any.html#a043b0c9a08845157bff81054d2c7f532a427afef4b22c6f2737c71606a2f86d1e":[9,0,0,4,7,7,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX32 =
 "namespacedpp_1_1unicode__emoji.html#a0a00fea42d6da10a0b762db57bb2debb":[9,0,0,7,147],
 "namespacedpp_1_1unicode__emoji.html#a0a04ad5ddad079b19f6da9428f692f5b":[9,0,0,7,5533],
 "namespacedpp_1_1unicode__emoji.html#a0a059ab055f1e6501ca46b27412a5af6":[9,0,0,7,2312],
-"namespacedpp_1_1unicode__emoji.html#a0a096a88efab0cf8ed538de857aec517":[9,0,0,7,2228],
-"namespacedpp_1_1unicode__emoji.html#a0a0a3f0a893a80dc643fe3759fe11024":[9,0,0,7,124]
+"namespacedpp_1_1unicode__emoji.html#a0a096a88efab0cf8ed538de857aec517":[9,0,0,7,2228]
 };

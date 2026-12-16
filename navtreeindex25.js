@@ -1,5 +1,6 @@
 var NAVTREEINDEX25 =
 {
+"namespacedpp.html#a5aa5aff46815666cca6461d249ed5814":[9,0,0,330],
 "namespacedpp.html#a5ae7c530cff1cae7200e136bf8c1bf83":[9,0,0,486],
 "namespacedpp.html#a5ccea9f895c3e902f58f5d61ff748bf5":[9,0,0,476],
 "namespacedpp.html#a5ec9c45c4c6519489736761391fe9dd9":[9,0,0,370],
@@ -248,6 +249,5 @@ var NAVTREEINDEX25 =
 "namespacedpp.html#a953f1484a5140481ffab2b248618fb22adbf7e907b0a558eafd5b8ecffa3923e0":[9,0,0,423,0],
 "namespacedpp.html#a953f1484a5140481ffab2b248618fb22adfd8c10b3d77722f0c6f563d692af8e3":[9,0,0,423,5],
 "namespacedpp.html#a965939ea98a0cc2a038250fc73bd6e10":[9,0,0,468],
-"namespacedpp.html#a965a68f1c294ccefb1c145cda0bbfb03":[9,0,0,293],
-"namespacedpp.html#a9758c1c5e9637e64e889b672ef62465b":[9,0,0,307]
+"namespacedpp.html#a965a68f1c294ccefb1c145cda0bbfb03":[9,0,0,293]
 };

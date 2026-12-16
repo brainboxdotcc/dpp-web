@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"structdpp_1_1guild__create__t.html#a5c277ee79a8ef31736dc3795dbfc8d3f":[9,0,0,112,17],
 "structdpp_1_1guild__create__t.html#a603cd7283124f0673e3779bc11d417a6":[9,0,0,112,20],
 "structdpp_1_1guild__create__t.html#a603cd7283124f0673e3779bc11d417a6":[11,0,0,106,20],
 "structdpp_1_1guild__create__t.html#a6a266af2a91170b3cccdb543040fef8e":[11,0,0,106,16],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "structdpp_1_1guild__member__update__t.html#a2500c6d9987fbfc509fd0a960b1968e9":[9,0,0,120,9],
 "structdpp_1_1guild__member__update__t.html#a2d4777d1049d31ed943ecebfa2de7db9":[11,0,0,114,13],
 "structdpp_1_1guild__member__update__t.html#a2d4777d1049d31ed943ecebfa2de7db9":[9,0,0,120,13],
-"structdpp_1_1guild__member__update__t.html#a4645c2cc7dfe1def0b936d5726f7b8db":[11,0,0,114,10],
-"structdpp_1_1guild__member__update__t.html#a4645c2cc7dfe1def0b936d5726f7b8db":[9,0,0,120,10]
+"structdpp_1_1guild__member__update__t.html#a4645c2cc7dfe1def0b936d5726f7b8db":[11,0,0,114,10]
 };

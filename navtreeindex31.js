@@ -1,5 +1,6 @@
 var NAVTREEINDEX31 =
 {
+"namespacedpp_1_1colors.html#ab0eb7ba4772501c64ae9b1c83bcf9d23":[9,0,0,1,565],
 "namespacedpp_1_1colors.html#ab0f0e0de5f71cec9ee65c1e481012728":[9,0,0,1,581],
 "namespacedpp_1_1colors.html#ab11b8d1771e07f7ab9566d76070bca0a":[9,0,0,1,188],
 "namespacedpp_1_1colors.html#ab1343b203123e5b8fd9c76ddd8b26171":[9,0,0,1,652],
@@ -248,6 +249,5 @@ var NAVTREEINDEX31 =
 "namespacedpp_1_1detail_1_1promise.html#a5fd0e60be4c791b69232a7cb54567c1c":[9,0,0,4,4,2],
 "namespacedpp_1_1detail_1_1promise.html#ac50045a98e93d5672ecd46cb4ec896a2":[9,0,0,4,4,4],
 "namespacedpp_1_1detail_1_1std__coroutine.html":[9,0,0,4,5],
-"namespacedpp_1_1detail_1_1task.html":[9,0,0,4,6],
-"namespacedpp_1_1detail_1_1task.html#ae4957e39d00220ebdbf911e94cfa1a8b":[9,0,0,4,6,4]
+"namespacedpp_1_1detail_1_1task.html":[9,0,0,4,6]
 };

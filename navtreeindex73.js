@@ -1,5 +1,6 @@
 var NAVTREEINDEX73 =
 {
+"structdpp_1_1poll__results.html#a9698da0b31a8eec1bba6e8b411d99472":[9,0,0,195,2],
 "structdpp_1_1poll__results.html#abd1bd790e02239ba23da4b682b2d8d68":[11,0,0,189,1],
 "structdpp_1_1poll__results.html#abd1bd790e02239ba23da4b682b2d8d68":[9,0,0,195,1],
 "structdpp_1_1poll__results_1_1answer__count.html":[11,0,0,189,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX73 =
 "structdpp_1_1scheduled__event.html#a619918a42a53610c81a86865b5f33d56":[11,0,0,204,16],
 "structdpp_1_1scheduled__event.html#a7242a3f02f5c3b6f9320be74999d6703":[9,0,0,210,7],
 "structdpp_1_1scheduled__event.html#a7242a3f02f5c3b6f9320be74999d6703":[11,0,0,204,7],
-"structdpp_1_1scheduled__event.html#a772cb1260c9dd2a0f156a3a821390305":[9,0,0,210,4],
-"structdpp_1_1scheduled__event.html#a772cb1260c9dd2a0f156a3a821390305":[11,0,0,204,4]
+"structdpp_1_1scheduled__event.html#a772cb1260c9dd2a0f156a3a821390305":[9,0,0,210,4]
 };

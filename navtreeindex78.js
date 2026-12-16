@@ -1,5 +1,6 @@
 var NAVTREEINDEX78 =
 {
+"structdpp_1_1user__context__menu__t.html#a6aa31278f7c13e7707de2e4da642d1a1":[11,0,0,247,6],
 "structdpp_1_1user__context__menu__t.html#a6cd7044ce4450c62ccd77f5f223ac9d6":[11,0,0,247,45],
 "structdpp_1_1user__context__menu__t.html#a6cd7044ce4450c62ccd77f5f223ac9d6":[9,0,0,253,45],
 "structdpp_1_1user__context__menu__t.html#a72780273021b5e50c03e5264ebbbc57c":[9,0,0,253,27],
@@ -248,6 +249,5 @@ var NAVTREEINDEX78 =
 "structdpp_1_1voice__buffer__send__t.html#acbf0184f5904907fd59fe3c78d7e73da":[9,0,0,256,11],
 "structdpp_1_1voice__buffer__send__t.html#ad761e8dec36073665f520aaa13fbe6dc":[11,0,0,250,2],
 "structdpp_1_1voice__buffer__send__t.html#ad761e8dec36073665f520aaa13fbe6dc":[9,0,0,256,2],
-"structdpp_1_1voice__buffer__send__t.html#ae250d3a1ee0ad2e90ad075e1aead5478":[9,0,0,256,3],
-"structdpp_1_1voice__buffer__send__t.html#ae250d3a1ee0ad2e90ad075e1aead5478":[11,0,0,250,3]
+"structdpp_1_1voice__buffer__send__t.html#ae250d3a1ee0ad2e90ad075e1aead5478":[9,0,0,256,3]
 };

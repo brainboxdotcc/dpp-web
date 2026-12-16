@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"structdpp_1_1message__update__t.html#a5afbcd36109734ad0fca14ec848b73b7":[11,0,0,173,1],
 "structdpp_1_1message__update__t.html#a5c277ee79a8ef31736dc3795dbfc8d3f":[11,0,0,173,15],
 "structdpp_1_1message__update__t.html#a5c277ee79a8ef31736dc3795dbfc8d3f":[9,0,0,179,15],
 "structdpp_1_1message__update__t.html#a6cd7044ce4450c62ccd77f5f223ac9d6":[9,0,0,179,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "structdpp_1_1poll__media.html#a5235c4c5b956cc76331d006f49d485ae":[9,0,0,194,0],
 "structdpp_1_1poll__results.html":[11,0,0,189],
 "structdpp_1_1poll__results.html":[9,0,0,195],
-"structdpp_1_1poll__results.html#a9698da0b31a8eec1bba6e8b411d99472":[11,0,0,189,2],
-"structdpp_1_1poll__results.html#a9698da0b31a8eec1bba6e8b411d99472":[9,0,0,195,2]
+"structdpp_1_1poll__results.html#a9698da0b31a8eec1bba6e8b411d99472":[11,0,0,189,2]
 };
