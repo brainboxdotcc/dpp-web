@@ -102,7 +102,7 @@ $(document).ready(function(){initNavTree('structdpp_1_1discord__webhook__server.
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="structdpp_1_1discord__webhook__server-members.html">List of all members</a>  </div>
-  <div class="headertitle"><div class="title">dpp::discord_webhook_server Struct Reference</div></div>
+  <div class="headertitle"><div class="title">dpp::discord_webhook_server Struct Reference<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -129,24 +129,32 @@ $(document).ready(function(){initNavTree('structdpp_1_1discord__webhook__server.
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a547acdd5e1997cc970b72807a183e9bd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1discord__webhook__server.html#a547acdd5e1997cc970b72807a183e9bd">discord_webhook_server</a> (<a class="el" href="classdpp_1_1cluster.html">cluster</a> *<a class="el" href="structdpp_1_1socket__listener.html#adc251f3dfe1c146603983b63e5ccf443">creator</a>, const std::string &amp;discord_public_key, const std::string_view address, uint16_t port, const std::string &amp;ssl_private_key=&quot;&quot;, const std::string &amp;ssl_public_key=&quot;&quot;)</td></tr>
+<tr class="memitem:a547acdd5e1997cc970b72807a183e9bd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1discord__webhook__server.html#a547acdd5e1997cc970b72807a183e9bd">discord_webhook_server</a> (<a class="el" href="classdpp_1_1cluster.html">cluster</a> *<a class="el" href="structdpp_1_1socket__listener.html#adc251f3dfe1c146603983b63e5ccf443">creator</a>, const std::string &amp;discord_public_key, const std::string_view <a class="el" href="structdpp_1_1http__server.html#add87f73f25578c42ce26221fd4dc79fd">address</a>, uint16_t <a class="el" href="structdpp_1_1http__server.html#adcc6c7b3fb88b64e52699044c0fbd0e1">port</a>, const std::string &amp;ssl_private_key=&quot;&quot;, const std::string &amp;ssl_public_key=&quot;&quot;)</td></tr>
 <tr class="memdesc:a547acdd5e1997cc970b72807a183e9bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor for creation of a HTTP(S) server.  <a href="structdpp_1_1discord__webhook__server.html#a547acdd5e1997cc970b72807a183e9bd">More...</a><br /></td></tr>
 <tr class="separator:a547acdd5e1997cc970b72807a183e9bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaecf74556d0c164acd1288638d2d303e"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1discord__webhook__server.html#aaecf74556d0c164acd1288638d2d303e">~discord_webhook_server</a> ()=default</td></tr>
 <tr class="memdesc:aaecf74556d0c164acd1288638d2d303e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Virtual dtor.  <a href="structdpp_1_1discord__webhook__server.html#aaecf74556d0c164acd1288638d2d303e">More...</a><br /></td></tr>
 <tr class="separator:aaecf74556d0c164acd1288638d2d303e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae343e1e2425664d6263b2e0e836b6671"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1http__server.html#ae343e1e2425664d6263b2e0e836b6671">emplace</a> (<a class="el" href="namespacedpp.html#acfb6805855456fe93068c474c8f977c7">socket</a> newfd) override</td></tr>
-<tr class="memdesc:ae343e1e2425664d6263b2e0e836b6671"><td class="mdescLeft">&#160;</td><td class="mdescRight">Emplace a new request into the connection pool.  <a href="structdpp_1_1http__server.html#ae343e1e2425664d6263b2e0e836b6671">More...</a><br /></td></tr>
-<tr class="separator:ae343e1e2425664d6263b2e0e836b6671"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad4a3c8e33a7e71067b47e3b00bc53e3a"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1socket__listener.html#ad4a3c8e33a7e71067b47e3b00bc53e3a">emplace</a> (<a class="el" href="namespacedpp.html#acfb6805855456fe93068c474c8f977c7">socket</a> newfd)=0</td></tr>
+<tr class="memdesc:ad4a3c8e33a7e71067b47e3b00bc53e3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Emplace a new connection into the connection map for the server. This is a factory function which must be implemented by the deriving class.  <a href="structdpp_1_1socket__listener.html#ad4a3c8e33a7e71067b47e3b00bc53e3a">More...</a><br /></td></tr>
+<tr class="separator:ad4a3c8e33a7e71067b47e3b00bc53e3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1a3d7791b273a8056f306ae1874c2a47"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1socket__listener.html#a1a3d7791b273a8056f306ae1874c2a47">handle_accept</a> (<a class="el" href="namespacedpp.html#acfb6805855456fe93068c474c8f977c7">socket</a> sfd, const struct <a class="el" href="structdpp_1_1socket__events.html">socket_events</a> &amp;e)</td></tr>
 <tr class="memdesc:a1a3d7791b273a8056f306ae1874c2a47"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handle a new incoming socket with accept() Accepts a new connection, and calls <a class="el" href="structdpp_1_1socket__listener.html#ad4a3c8e33a7e71067b47e3b00bc53e3a" title="Emplace a new connection into the connection map for the server. This is a factory function which mus...">emplace()</a> if valid.  <a href="structdpp_1_1socket__listener.html#a1a3d7791b273a8056f306ae1874c2a47">More...</a><br /></td></tr>
 <tr class="separator:a1a3d7791b273a8056f306ae1874c2a47"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad24895dc4d725254f1f4b1214f0a8f8f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1discord__webhook__server.html#ad24895dc4d725254f1f4b1214f0a8f8f">handle_request</a> (<a class="el" href="classdpp_1_1http__server__request.html">http_server_request</a> *request)</td></tr>
 <tr class="memdesc:ad24895dc4d725254f1f4b1214f0a8f8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handle Discord outbound webhook.  <a href="structdpp_1_1discord__webhook__server.html#ad24895dc4d725254f1f4b1214f0a8f8f">More...</a><br /></td></tr>
 <tr class="separator:ad24895dc4d725254f1f4b1214f0a8f8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6ab41d92f86f5d1fd0234fb0ff1508d7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1http__server.html#a6ab41d92f86f5d1fd0234fb0ff1508d7">http_server_request_event</a> ([callback=std::move(<a class="el" href="structdpp_1_1discord__webhook__server.html#ad24895dc4d725254f1f4b1214f0a8f8f">handle_request</a>)](<a class="el" href="classdpp_1_1http__server__request.html">http_server_request</a> *request) { request-&gt;defer_response();run_request(request-&gt;shared_from_this(), callback);})</td></tr>
+<tr class="separator:a6ab41d92f86f5d1fd0234fb0ff1508d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
+<tr class="memitem:a9b10b84f29119d56767f8412901fec63"><td class="memTemplParams" colspan="2">template&lt;typename F &gt; </td></tr>
+<tr class="memitem:a9b10b84f29119d56767f8412901fec63"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structdpp_1_1http__server.html#a9b10b84f29119d56767f8412901fec63">__pad0__</a>: <a class="el" href="structdpp_1_1http__server.html">http_server</a>(<a class="el" href="structdpp_1_1socket__listener.html#adc251f3dfe1c146603983b63e5ccf443">creator</a></td></tr>
+<tr class="memdesc:a9b10b84f29119d56767f8412901fec63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct an HTTP server with a coroutine request handler.  <a href="structdpp_1_1http__server.html#a9b10b84f29119d56767f8412901fec63">More...</a><br /></td></tr>
+<tr class="separator:a9b10b84f29119d56767f8412901fec63"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:add87f73f25578c42ce26221fd4dc79fd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1http__server.html#add87f73f25578c42ce26221fd4dc79fd">address</a></td></tr>
+<tr class="separator:add87f73f25578c42ce26221fd4dc79fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae7393791211c60ba31911346f5cc1a02"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1http__server.html#ae7393791211c60ba31911346f5cc1a02">bound_port</a></td></tr>
 <tr class="memdesc:ae7393791211c60ba31911346f5cc1a02"><td class="mdescLeft">&#160;</td><td class="mdescRight">Port we are listening on.  <a href="structdpp_1_1http__server.html#ae7393791211c60ba31911346f5cc1a02">More...</a><br /></td></tr>
 <tr class="separator:ae7393791211c60ba31911346f5cc1a02"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -168,9 +176,15 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a0e6f31168b3302c71a1334dd7a65a0ab"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1socket__listener.html#a0e6f31168b3302c71a1334dd7a65a0ab">plaintext</a></td></tr>
 <tr class="memdesc:a0e6f31168b3302c71a1334dd7a65a0ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if plain text connections to the server are allowed.  <a href="structdpp_1_1socket__listener.html#a0e6f31168b3302c71a1334dd7a65a0ab">More...</a><br /></td></tr>
 <tr class="separator:a0e6f31168b3302c71a1334dd7a65a0ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcc6c7b3fb88b64e52699044c0fbd0e1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1http__server.html#adcc6c7b3fb88b64e52699044c0fbd0e1">port</a></td></tr>
+<tr class="separator:adcc6c7b3fb88b64e52699044c0fbd0e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aab29ba46a0e04fcadbe54df3cc070a1c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1http__server.html#aab29ba46a0e04fcadbe54df3cc070a1c">private_key</a></td></tr>
+<tr class="separator:aab29ba46a0e04fcadbe54df3cc070a1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a102e5f91201e187e13f57816b180d66f"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1socket__listener.html#a102e5f91201e187e13f57816b180d66f">private_key_file</a></td></tr>
 <tr class="memdesc:a102e5f91201e187e13f57816b180d66f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Private key PEM file path, if running an SSL server.  <a href="structdpp_1_1socket__listener.html#a102e5f91201e187e13f57816b180d66f">More...</a><br /></td></tr>
 <tr class="separator:a102e5f91201e187e13f57816b180d66f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1da21af515dfd77d2c5bcbd08cc174ca"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1http__server.html#a1da21af515dfd77d2c5bcbd08cc174ca">public_key</a></td></tr>
+<tr class="separator:a1da21af515dfd77d2c5bcbd08cc174ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a85d5ba5395875c51c4952620c5cbb2f9"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1socket__listener.html#a85d5ba5395875c51c4952620c5cbb2f9">public_key_file</a></td></tr>
 <tr class="memdesc:a85d5ba5395875c51c4952620c5cbb2f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Public key PEM file path, if running an SSL server.  <a href="structdpp_1_1socket__listener.html#a85d5ba5395875c51c4952620c5cbb2f9">More...</a><br /></td></tr>
 <tr class="separator:a85d5ba5395875c51c4952620c5cbb2f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -280,8 +294,8 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="ae343e1e2425664d6263b2e0e836b6671" name="ae343e1e2425664d6263b2e0e836b6671"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae343e1e2425664d6263b2e0e836b6671">&#9670;&nbsp;</a></span>emplace()</h2>
+<a id="ad4a3c8e33a7e71067b47e3b00bc53e3a" name="ad4a3c8e33a7e71067b47e3b00bc53e3a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad4a3c8e33a7e71067b47e3b00bc53e3a">&#9670;&nbsp;</a></span>emplace()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -290,7 +304,7 @@ Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void dpp::http_server::emplace </td>
+          <td class="memname">virtual void <a class="el" href="structdpp_1_1socket__listener.html">dpp::socket_listener</a>&lt; <a class="el" href="classdpp_1_1http__server__request.html">http_server_request</a> , typename &gt;::emplace </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="namespacedpp.html#acfb6805855456fe93068c474c8f977c7">socket</a>&#160;</td>
           <td class="paramname"><em>newfd</em></td><td>)</td>
@@ -299,20 +313,18 @@ Public Attributes</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span><span class="mlabel">inherited</span></span>  </td>
+<span class="mlabels"><span class="mlabel">pure virtual</span><span class="mlabel">inherited</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Emplace a new request into the connection pool. </p>
+<p>Emplace a new connection into the connection map for the server. This is a factory function which must be implemented by the deriving class. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">newfd</td><td>file descriptor of new request </td></tr>
+    <tr><td class="paramname">newfd</td><td>File descriptor for new connection </td></tr>
   </table>
   </dd>
 </dl>
-
-<p>Implements <a class="el" href="structdpp_1_1socket__listener.html#ad4a3c8e33a7e71067b47e3b00bc53e3a">dpp::socket_listener&lt; http_server_request &gt;</a>.</p>
 
 </div>
 </div>
@@ -350,7 +362,7 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Handle a new incoming socket with accept() Accepts a new connection, and calls <a class="el" href="structdpp_1_1http__server.html#ae343e1e2425664d6263b2e0e836b6671" title="Emplace a new request into the connection pool.">emplace()</a> if valid. </p>
+<p>Handle a new incoming socket with accept() Accepts a new connection, and calls <a class="el" href="structdpp_1_1socket__listener.html#ad4a3c8e33a7e71067b47e3b00bc53e3a" title="Emplace a new connection into the connection map for the server. This is a factory function which mus...">emplace()</a> if valid. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">sfd</td><td>File descriptor for listening socket </td></tr>
@@ -387,7 +399,92 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a6ab41d92f86f5d1fd0234fb0ff1508d7" name="a6ab41d92f86f5d1fd0234fb0ff1508d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ab41d92f86f5d1fd0234fb0ff1508d7">&#9670;&nbsp;</a></span>http_server_request_event()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">dpp::http_server::http_server_request_event </td>
+          <td>(</td>
+          <td class="paramtype">[callback = std::move(handle_request)] (<a class="el" href="classdpp_1_1http__server__request.html">http_server_request</a> *request) { request-&gt;defer_response();run_request(request-&gt;shared_from_this(), callback);}&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="a9b10b84f29119d56767f8412901fec63" name="a9b10b84f29119d56767f8412901fec63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b10b84f29119d56767f8412901fec63">&#9670;&nbsp;</a></span>__pad0__</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename F &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">dpp::http_server::__pad0__</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Construct an HTTP server with a coroutine request handler. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">creator</td><td>Owning cluster </td></tr>
+    <tr><td class="paramname">address</td><td>Address to bind to </td></tr>
+    <tr><td class="paramname">port</td><td>Port to listen on </td></tr>
+    <tr><td class="paramname">handle_request</td><td>Coroutine handler </td></tr>
+    <tr><td class="paramname">private_key</td><td>Private key PEM file </td></tr>
+    <tr><td class="paramname">public_key</td><td>Public key PEM file </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="add87f73f25578c42ce26221fd4dc79fd" name="add87f73f25578c42ce26221fd4dc79fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#add87f73f25578c42ce26221fd4dc79fd">&#9670;&nbsp;</a></span>address</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">dpp::http_server::address</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ae7393791211c60ba31911346f5cc1a02" name="ae7393791211c60ba31911346f5cc1a02"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae7393791211c60ba31911346f5cc1a02">&#9670;&nbsp;</a></span>bound_port</h2>
 
@@ -556,6 +653,50 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="adcc6c7b3fb88b64e52699044c0fbd0e1" name="adcc6c7b3fb88b64e52699044c0fbd0e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcc6c7b3fb88b64e52699044c0fbd0e1">&#9670;&nbsp;</a></span>port</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">dpp::http_server::port</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aab29ba46a0e04fcadbe54df3cc070a1c" name="aab29ba46a0e04fcadbe54df3cc070a1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab29ba46a0e04fcadbe54df3cc070a1c">&#9670;&nbsp;</a></span>private_key</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">dpp::http_server::private_key</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a102e5f91201e187e13f57816b180d66f" name="a102e5f91201e187e13f57816b180d66f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a102e5f91201e187e13f57816b180d66f">&#9670;&nbsp;</a></span>private_key_file</h2>
 
@@ -578,6 +719,36 @@ Public Attributes</h2></td></tr>
 
 <p>Private key PEM file path, if running an SSL server. </p>
 
+</div>
+</div>
+<a id="a1da21af515dfd77d2c5bcbd08cc174ca" name="a1da21af515dfd77d2c5bcbd08cc174ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1da21af515dfd77d2c5bcbd08cc174ca">&#9670;&nbsp;</a></span>public_key</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">dpp::http_server::public_key</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">{</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line"> </div>
+<div class="line">    </div>
+<div class="line">    <span class="keywordtype">void</span> <a class="code hl_function" href="structdpp_1_1socket__listener.html#ad4a3c8e33a7e71067b47e3b00bc53e3a">emplace</a>(<a class="code hl_typedef" href="namespacedpp.html#acfb6805855456fe93068c474c8f977c7">socket</a> newfd) <span class="keyword">override</span></div>
+<div class="ttc" id="anamespacedpp_html_acfb6805855456fe93068c474c8f977c7"><div class="ttname"><a href="namespacedpp.html#acfb6805855456fe93068c474c8f977c7">dpp::socket</a></div><div class="ttdeci">int socket</div><div class="ttdoc">Represents a socket file descriptor. This is used to ensure parity between windows and unix-like syst...</div><div class="ttdef"><b>Definition:</b> socket.h:38</div></div>
+<div class="ttc" id="astructdpp_1_1socket__listener_html_ad4a3c8e33a7e71067b47e3b00bc53e3a"><div class="ttname"><a href="structdpp_1_1socket__listener.html#ad4a3c8e33a7e71067b47e3b00bc53e3a">dpp::socket_listener&lt; http_server_request &gt;::emplace</a></div><div class="ttdeci">virtual void emplace(socket newfd)=0</div><div class="ttdoc">Emplace a new connection into the connection map for the server. This is a factory function which mus...</div></div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="a85d5ba5395875c51c4952620c5cbb2f9" name="a85d5ba5395875c51c4952620c5cbb2f9"></a>

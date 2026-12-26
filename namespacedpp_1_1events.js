@@ -69,5 +69,6 @@ var namespacedpp_1_1events =
     [ "voice_server_update", "classdpp_1_1events_1_1voice__server__update.html", "classdpp_1_1events_1_1voice__server__update" ],
     [ "voice_state_update", "classdpp_1_1events_1_1voice__state__update.html", "classdpp_1_1events_1_1voice__state__update" ],
     [ "webhooks_update", "classdpp_1_1events_1_1webhooks__update.html", "classdpp_1_1events_1_1webhooks__update" ],
-    [ "internal_handle_interaction", "namespacedpp_1_1events.html#aa33d90e75c1ac9ada8fbdb560d040f84", null ]
+    [ "internal_handle_interaction", "namespacedpp_1_1events.html#aa33d90e75c1ac9ada8fbdb560d040f84", null ],
+    [ "internal_handle_interaction_async", "namespacedpp_1_1events.html#a9f8d433f17cecee9b20e20876469c2a6", null ]
 ];

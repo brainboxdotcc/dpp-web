@@ -322,6 +322,9 @@ Classes</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:aa33d90e75c1ac9ada8fbdb560d040f84"><td class="memItemLeft" align="right" valign="top">std::string DPP_EXPORT&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacedpp_1_1events.html#aa33d90e75c1ac9ada8fbdb560d040f84">internal_handle_interaction</a> (<a class="el" href="classdpp_1_1cluster.html">cluster</a> *creator, uint16_t shard_id, <a class="el" href="namespacedpp.html#ae9134a9d8edf8adcb87e979bb7a7343e">json</a> &amp;d, const std::string &amp;raw, bool from_webhook)</td></tr>
 <tr class="separator:aa33d90e75c1ac9ada8fbdb560d040f84"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f8d433f17cecee9b20e20876469c2a6"><td class="memItemLeft" align="right" valign="top">std::string DPP_EXPORT&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacedpp_1_1events.html#a9f8d433f17cecee9b20e20876469c2a6">internal_handle_interaction_async</a> (<a class="el" href="classdpp_1_1cluster.html">cluster</a> *creator, uint16_t shard_id, <a class="el" href="namespacedpp.html#ae9134a9d8edf8adcb87e979bb7a7343e">json</a> &amp;d, const std::string &amp;raw, bool from_webhook, std::function&lt; bool(const std::string &amp;)&gt; completion)</td></tr>
+<tr class="memdesc:a9f8d433f17cecee9b20e20876469c2a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dispatch an interaction with asynchronous webhook response delivery.  <a href="namespacedpp_1_1events.html#a9f8d433f17cecee9b20e20876469c2a6">More...</a><br /></td></tr>
+<tr class="separator:a9f8d433f17cecee9b20e20876469c2a6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p >Route interaction event. </p>
@@ -381,6 +384,72 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9f8d433f17cecee9b20e20876469c2a6" name="a9f8d433f17cecee9b20e20876469c2a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f8d433f17cecee9b20e20876469c2a6">&#9670;&nbsp;</a></span>internal_handle_interaction_async()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string DPP_EXPORT dpp::events::internal_handle_interaction_async </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classdpp_1_1cluster.html">cluster</a> *&#160;</td>
+          <td class="paramname"><em>creator</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>shard_id</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacedpp.html#ae9134a9d8edf8adcb87e979bb7a7343e">json</a> &amp;&#160;</td>
+          <td class="paramname"><em>d</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>raw</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>from_webhook</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::function&lt; bool(const std::string &amp;)&gt;&#160;</td>
+          <td class="paramname"><em>completion</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Dispatch an interaction with asynchronous webhook response delivery. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">creator</td><td>Owning cluster </td></tr>
+    <tr><td class="paramname">shard_id</td><td>Shard ID </td></tr>
+    <tr><td class="paramname">d</td><td>Interaction JSON </td></tr>
+    <tr><td class="paramname">raw</td><td>Raw event JSON </td></tr>
+    <tr><td class="paramname">from_webhook</td><td>True for webhook interactions </td></tr>
+    <tr><td class="paramname">completion</td><td>Callback receiving the initial response </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Immediate response, if available </dd></dl>
 
 </div>
 </div>

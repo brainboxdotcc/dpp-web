@@ -1,11 +1,94 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.3" xml:lang="en-US">
-  <compounddef id="structdpp_1_1http__server" kind="struct" language="C++" prot="public">
+  <compounddef id="structdpp_1_1http__server" kind="struct" language="C++" prot="public" abstract="yes">
     <compoundname>dpp::http_server</compoundname>
     <basecompoundref refid="structdpp_1_1socket__listener" prot="public" virt="non-virtual">dpp::socket_listener&lt; http_server_request &gt;</basecompoundref>
     <derivedcompoundref refid="structdpp_1_1discord__webhook__server" prot="public" virt="non-virtual">dpp::discord_webhook_server</derivedcompoundref>
     <includes local="no">http_server.h</includes>
       <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structdpp_1_1http__server_1a9b10b84f29119d56767f8412901fec63" prot="public" static="no" mutable="no">
+        <templateparamlist>
+          <param>
+            <type>typename F</type>
+          </param>
+        </templateparamlist>
+        <type></type>
+        <definition>dpp::http_server::__pad0__</definition>
+        <argsstring></argsstring>
+        <name>__pad0__</name>
+        <bitfield> http_server(creator</bitfield>
+        <briefdescription>
+<para>Construct an HTTP server with a coroutine request handler. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>creator</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Owning cluster </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>address</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address to bind to </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>port</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Port to listen on </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>handle_request</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Coroutine handler </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>private_key</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Private key PEM file </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>public_key</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Public key PEM file </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server.h" line="68" column="17" bodyfile="include/dpp/http_server.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdpp_1_1http__server_1add87f73f25578c42ce26221fd4dc79fd" prot="public" static="no" mutable="no">
+        <type></type>
+        <definition>dpp::http_server::address</definition>
+        <argsstring></argsstring>
+        <name>address</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server.h" line="86" column="2" bodyfile="include/dpp/http_server.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
       <memberdef kind="variable" id="structdpp_1_1http__server_1ae7393791211c60ba31911346f5cc1a02" prot="public" static="no" mutable="no">
         <type>uint16_t</type>
         <definition>uint16_t dpp::http_server::bound_port</definition>
@@ -104,6 +187,32 @@
         </inbodydescription>
         <location file="include/dpp/socket_listener.h" line="68" column="6" bodyfile="include/dpp/socket_listener.h" bodystart="68" bodyend="-1"/>
       </memberdef>
+      <memberdef kind="variable" id="structdpp_1_1http__server_1adcc6c7b3fb88b64e52699044c0fbd0e1" prot="public" static="no" mutable="no">
+        <type></type>
+        <definition>dpp::http_server::port</definition>
+        <argsstring></argsstring>
+        <name>port</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server.h" line="86" column="10" bodyfile="include/dpp/http_server.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdpp_1_1http__server_1aab29ba46a0e04fcadbe54df3cc070a1c" prot="public" static="no" mutable="no">
+        <type></type>
+        <definition>dpp::http_server::private_key</definition>
+        <argsstring></argsstring>
+        <name>private_key</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server.h" line="89" column="2" bodyfile="include/dpp/http_server.h" bodystart="89" bodyend="-1"/>
+      </memberdef>
       <memberdef kind="variable" id="structdpp_1_1socket__listener_1a102e5f91201e187e13f57816b180d66f" prot="public" static="no" mutable="no">
         <type>std::string</type>
         <definition>std::string dpp::socket_listener&lt; http_server_request , typename &gt;::private_key_file</definition>
@@ -117,6 +226,25 @@
         <inbodydescription>
         </inbodydescription>
         <location file="include/dpp/socket_listener.h" line="73" column="13" bodyfile="include/dpp/socket_listener.h" bodystart="73" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdpp_1_1http__server_1a1da21af515dfd77d2c5bcbd08cc174ca" prot="public" static="no" mutable="no">
+        <type></type>
+        <definition>dpp::http_server::public_key</definition>
+        <argsstring></argsstring>
+        <name>public_key</name>
+        <initializer>{
+	}
+
+
+	
+	void <ref refid="structdpp_1_1socket__listener_1ad4a3c8e33a7e71067b47e3b00bc53e3a" kindref="member">emplace</ref>(<ref refid="namespacedpp_1acfb6805855456fe93068c474c8f977c7" kindref="member">socket</ref> newfd) override</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server.h" line="89" column="14" bodyfile="include/dpp/http_server.h" bodystart="89" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structdpp_1_1socket__listener_1a85d5ba5395875c51c4952620c5cbb2f9" prot="public" static="no" mutable="no">
         <type>std::string</type>
@@ -250,20 +378,19 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server.h" line="69" column="9" bodyfile="include/dpp/http_server.h" bodystart="69" bodyend="71"/>
+        <location file="include/dpp/http_server.h" line="102" column="9" bodyfile="include/dpp/http_server.h" bodystart="102" bodyend="104"/>
       </memberdef>
-      <memberdef kind="function" id="structdpp_1_1http__server_1ae343e1e2425664d6263b2e0e836b6671" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+      <memberdef kind="function" id="structdpp_1_1socket__listener_1ad4a3c8e33a7e71067b47e3b00bc53e3a" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type>void</type>
-        <definition>void dpp::http_server::emplace</definition>
-        <argsstring>(socket newfd) override</argsstring>
+        <definition>virtual void dpp::socket_listener&lt; http_server_request , typename &gt;::emplace</definition>
+        <argsstring>(socket newfd)=0</argsstring>
         <name>emplace</name>
-        <reimplements refid="structdpp_1_1socket__listener_1ad4a3c8e33a7e71067b47e3b00bc53e3a">emplace</reimplements>
         <param>
           <type><ref refid="namespacedpp_1acfb6805855456fe93068c474c8f977c7" kindref="member">socket</ref></type>
           <declname>newfd</declname>
         </param>
         <briefdescription>
-<para>Emplace a new request into the connection pool. </para>
+<para>Emplace a new connection into the connection map for the server. This is a factory function which must be implemented by the deriving class. </para>
         </briefdescription>
         <detaileddescription>
 <para><parameterlist kind="param"><parameteritem>
@@ -271,7 +398,7 @@
 <parametername>newfd</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>file descriptor of new request </para>
+<para>File descriptor for new connection </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
@@ -279,7 +406,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server.h" line="64" column="6"/>
+        <location file="include/dpp/socket_listener.h" line="153" column="14"/>
       </memberdef>
       <memberdef kind="function" id="structdpp_1_1socket__listener_1a1a3d7791b273a8056f306ae1874c2a47" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
         <type>void</type>
@@ -320,6 +447,70 @@
         <inbodydescription>
         </inbodydescription>
         <location file="include/dpp/socket_listener.h" line="141" column="14" bodyfile="include/dpp/socket_listener.h" bodystart="141" bodyend="146"/>
+      </memberdef>
+      <memberdef kind="function" id="structdpp_1_1http__server_1a6ab41d92f86f5d1fd0234fb0ff1508d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>dpp::http_server::http_server_request_event</definition>
+        <argsstring>([callback=std::move(handle_request)](http_server_request *request) { request-&gt;defer_response();run_request(request-&gt;shared_from_this(), callback);})</argsstring>
+        <name>http_server_request_event</name>
+        <param>
+          <attributes>[callback=std::move(handle_request)]</attributes>
+          <type>(<ref refid="classdpp_1_1http__server__request" kindref="compound">http_server_request</ref> *request) { request-&gt;defer_response();run_request(request-&gt;shared_from_this(), callback);}</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server.h" line="86" column="15"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="structdpp_1_1http__server_1abf702b262c9fdb36c29220d5f1229bcd" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename F</type>
+          </param>
+        </templateparamlist>
+        <type><ref refid="structdpp_1_1job" kindref="compound">dpp::job</ref></type>
+        <definition>static dpp::job dpp::http_server::run_request</definition>
+        <argsstring>(std::shared_ptr&lt; http_server_request &gt; request, F callback)</argsstring>
+        <name>run_request</name>
+        <param>
+          <type>std::shared_ptr&lt; <ref refid="classdpp_1_1http__server__request" kindref="compound">http_server_request</ref> &gt;</type>
+          <declname>request</declname>
+        </param>
+        <param>
+          <type>F</type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+<para>Keep the request and coroutine callable alive across suspension. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>request</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Request being handled </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>callback</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Coroutine handler </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server.h" line="68" column="17" bodyfile="include/dpp/http_server.h" bodystart="68" bodyend="71"/>
       </memberdef>
       </sectiondef>
     <briefdescription>
@@ -623,21 +814,28 @@
         <label>websocket_protocol_t</label>
       </node>
     </collaborationgraph>
-    <location file="include/dpp/http_server.h" line="37" column="1" bodyfile="include/dpp/http_server.h" bodystart="37" bodyend="72"/>
+    <location file="include/dpp/http_server.h" line="37" column="1" bodyfile="include/dpp/http_server.h" bodystart="37" bodyend="105"/>
     <listofallmembers>
+      <member refid="structdpp_1_1http__server_1a9b10b84f29119d56767f8412901fec63" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>__pad0__</name></member>
+      <member refid="structdpp_1_1http__server_1add87f73f25578c42ce26221fd4dc79fd" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>address</name></member>
       <member refid="structdpp_1_1http__server_1ae7393791211c60ba31911346f5cc1a02" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>bound_port</name></member>
       <member refid="structdpp_1_1socket__listener_1afa52fd464901a764d39060c7ea640acd" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>close_event</name></member>
       <member refid="structdpp_1_1socket__listener_1a2afbb16c17ac91d491775e589ed784d9" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>connections</name></member>
       <member refid="structdpp_1_1socket__listener_1adc251f3dfe1c146603983b63e5ccf443" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>creator</name></member>
-      <member refid="structdpp_1_1http__server_1ae343e1e2425664d6263b2e0e836b6671" prot="public" virt="virtual"><scope>dpp::http_server</scope><name>emplace</name></member>
+      <member refid="structdpp_1_1socket__listener_1ad4a3c8e33a7e71067b47e3b00bc53e3a" prot="public" virt="pure-virtual"><scope>dpp::http_server</scope><name>emplace</name></member>
       <member refid="structdpp_1_1socket__listener_1a4c98537155766c325a8d417d873e2017" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>events</name></member>
       <member refid="structdpp_1_1socket__listener_1a3fed071f1108cd751b3381876175943a" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>fd</name></member>
       <member refid="structdpp_1_1socket__listener_1a1a3d7791b273a8056f306ae1874c2a47" prot="public" virt="virtual"><scope>dpp::http_server</scope><name>handle_accept</name></member>
       <member refid="structdpp_1_1http__server_1a2ba3e4e702e493ed89bba850c3c60ad5" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>http_server</name></member>
+      <member refid="structdpp_1_1http__server_1a6ab41d92f86f5d1fd0234fb0ff1508d7" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>http_server_request_event</name></member>
       <member refid="structdpp_1_1socket__listener_1a0e6f31168b3302c71a1334dd7a65a0ab" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>plaintext</name></member>
+      <member refid="structdpp_1_1http__server_1adcc6c7b3fb88b64e52699044c0fbd0e1" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>port</name></member>
+      <member refid="structdpp_1_1http__server_1aab29ba46a0e04fcadbe54df3cc070a1c" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>private_key</name></member>
       <member refid="structdpp_1_1socket__listener_1a102e5f91201e187e13f57816b180d66f" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>private_key_file</name></member>
+      <member refid="structdpp_1_1http__server_1a1da21af515dfd77d2c5bcbd08cc174ca" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>public_key</name></member>
       <member refid="structdpp_1_1socket__listener_1a85d5ba5395875c51c4952620c5cbb2f9" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>public_key_file</name></member>
       <member refid="structdpp_1_1http__server_1a0cc660796d16d37a42befb0c02b90b6d" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>request_handler</name></member>
+      <member refid="structdpp_1_1http__server_1abf702b262c9fdb36c29220d5f1229bcd" prot="private" virt="non-virtual"><scope>dpp::http_server</scope><name>run_request</name></member>
       <member refid="structdpp_1_1socket__listener_1aeb8aa4b7c686ff415157ceb9c117e479" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>socket_listener</name></member>
       <member refid="structdpp_1_1http__server_1af0f3faa04128894c0398a6665b15e859" prot="public" virt="virtual"><scope>dpp::http_server</scope><name>~http_server</name></member>
       <member refid="structdpp_1_1socket__listener_1ada36ac97c4b68ace8653394fb94f6107" prot="public" virt="non-virtual"><scope>dpp::http_server</scope><name>~socket_listener</name></member>

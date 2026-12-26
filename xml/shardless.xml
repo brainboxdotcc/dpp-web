@@ -61,7 +61,6 @@ digraph DPP_Event_Delivery {
  ✅ No need to keep shards connected, saving resources <linebreak/>
   </para>
 </entry><entry thead="no"><para>❎ Only slash commands and other components interactions can be used as entry points to the bot. Other events do not fire. <linebreak/>
- ❎ Special consideration needs to be given to request/response flow. <linebreak/>
  ❎ Without shards you don&apos;t have cache, so must rely entirely on resolved data and API calls. <linebreak/>
    </para>
 </entry></row>
@@ -70,7 +69,7 @@ digraph DPP_Event_Delivery {
 </sect2>
 <sect2 id="shardless_1autotoc_md87">
 <title>Creating the Discord bot</title>
-<para>The first step is actually the easiest; enabling websocket event support in D++ is as simple as one method call, and specific parameters when initialising the cluster.bot</para>
+<para>The first step is actually the easiest; enabling webhook event support in D++ is as simple as one method call, and specific parameters when initialising the cluster.</para>
 <para>Please see the example below:</para>
 <para><programlisting filename="shardless.cpp"><codeline><highlight class="preprocessor">#include<sp/>&lt;dpp/dpp.h&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline><highlight class="normal"></highlight></codeline>
@@ -100,15 +99,26 @@ digraph DPP_Event_Delivery {
 <codeline><highlight class="normal">}</highlight></codeline>
 </programlisting></para>
 <para>Note that you can get the public key from your application settings in the Discord Developer Portal. It is <bold>not</bold> your bot token!</para>
-<para><simplesect kind="warning"><para>It is important that if your bot works via webhook events, you do not delay in responding. You must respond as fast as possible to the request, with an <computeroutput>event.reply()</computeroutput>. You can always acknowledge the response with <computeroutput>event.thinking()</computeroutput> and edit the interaction later, but this must be done in a separate flow, NOT within the slashcommand event. This is because when you are in the event handler you are directly building a HTTP response that is directly sent back to Discord in an established HTTP request. You can follow up with other API calls if you wish later on. Each request is placed into D++&apos;s thread pool, so you don&apos;t have to worry too much about blocking for a little while but remember users expect snappy responses and Discord have a 3 second hard limit on replies!</para>
+<para><simplesect kind="warning"><para>Discord requires an initial interaction response within 3 seconds, regardless of whether the interaction is received via a shard or a webhook. If your handler needs longer, acknowledge the interaction with <computeroutput>event.thinking()</computeroutput> or <computeroutput>co_await event.co_thinking()</computeroutput> and edit the original response later.</para>
 </simplesect>
 </para>
+<sect3 id="shardless_1autotoc_md88">
+<title>Using coroutines</title>
+<para>Coroutine based interaction handlers work with both shards and reverse webhooks. You can suspend within the event handler before replying, or acknowledge the interaction and continue processing within the same handler. There is no need to use a separate callback or thread specifically for webhook interactions.</para>
+<para>For example, replace the slash command handler above with:</para>
+<para><programlisting filename=".cpp"><codeline><highlight class="normal">bot.on_slashcommand([&amp;bot](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structdpp_1_1slashcommand__t" kindref="compound">dpp::slashcommand_t</ref>&amp;<sp/>event)<sp/>-&gt;<sp/><ref refid="classdpp_1_1task" kindref="compound">dpp::task&lt;void&gt;</ref><sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/>bot.co_sleep(1);</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">event</highlight><highlight class="normal">.co_reply(</highlight><highlight class="stringliteral">&quot;hello<sp/>to<sp/>you<sp/>too&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline><highlight class="normal">});</highlight></codeline>
+</programlisting></para>
+<para>The HTTP response is sent when you reply to or acknowledge the interaction, rather than waiting for the coroutine to finish. Existing callback based handlers continue to work, including in builds with <computeroutput>DPP_NO_CORO</computeroutput>.</para>
+</sect3>
 </sect2>
-<sect2 id="shardless_1autotoc_md88">
+<sect2 id="shardless_1autotoc_md89">
 <title>Setting Up a reverse proxy to route to your bot</title>
 <para>Next, you should set up a reverse proxy using <bold>Nginx</bold> or <bold>Apache</bold> to forward requests from a public-facing HTTPS endpoint to a Discord bot listening on <computeroutput>localhost:3000</computeroutput>. Discord mandates that all webhook endpoints for interactions must be HTTPS with a valid non self-signed certificate.</para>
 <para>We will use a free <bold>Let&apos;s Encrypt</bold> certificate for SSL on the proxy, while allowing the bot itself to run using plaintext or self-signed SSL.</para>
-<sect3 id="shardless_1autotoc_md89">
+<sect3 id="shardless_1autotoc_md90">
 <title>Prerequisites</title>
 <para><itemizedlist>
 <listitem><para>A <bold>Linux server</bold></para>
@@ -120,15 +130,15 @@ digraph DPP_Event_Delivery {
 </para>
 </sect3>
 </sect2>
-<sect2 id="shardless_1autotoc_md90">
+<sect2 id="shardless_1autotoc_md91">
 <title>Option 1: Setting Up Nginx as a Reverse Proxy</title>
-<sect3 id="shardless_1autotoc_md91">
+<sect3 id="shardless_1autotoc_md92">
 <title>Install Nginx</title>
 <para><programlisting filename=".sh"><codeline><highlight class="normal">sudo<sp/>apt<sp/>update</highlight></codeline>
 <codeline><highlight class="normal">sudo<sp/>apt<sp/>install<sp/>nginx<sp/>-y</highlight></codeline>
 </programlisting></para>
 </sect3>
-<sect3 id="shardless_1autotoc_md92">
+<sect3 id="shardless_1autotoc_md93">
 <title>Configure Nginx</title>
 <para>Create a new configuration file: <programlisting filename=".sh"><codeline><highlight class="normal">sudo<sp/>nano<sp/>/etc/nginx/sites-available/discord_bot</highlight></codeline>
 </programlisting></para>
@@ -153,15 +163,15 @@ digraph DPP_Event_Delivery {
 <codeline><highlight class="normal">sudo<sp/>systemctl<sp/>restart<sp/>nginx</highlight></codeline>
 </programlisting></para>
 </sect3>
-<sect3 id="shardless_1autotoc_md93">
+<sect3 id="shardless_1autotoc_md94">
 <title>Enable Let&apos;s Encrypt SSL</title>
 <para><programlisting filename=".sh"><codeline><highlight class="normal">sudo<sp/>certbot<sp/>--nginx<sp/>-d<sp/>example.com</highlight></codeline>
 </programlisting> Certbot will automatically update the Nginx configuration for HTTPS.</para>
 </sect3>
 </sect2>
-<sect2 id="shardless_1autotoc_md94">
+<sect2 id="shardless_1autotoc_md95">
 <title>Option 2: Setting Up Apache as a Reverse Proxy</title>
-<sect3 id="shardless_1autotoc_md95">
+<sect3 id="shardless_1autotoc_md96">
 <title>Install Apache and Modules</title>
 <para><programlisting filename=".sh"><codeline><highlight class="normal">sudo<sp/>apt<sp/>update</highlight></codeline>
 <codeline><highlight class="normal">sudo<sp/>apt<sp/>install<sp/>apache2<sp/>-y</highlight></codeline>
@@ -169,7 +179,7 @@ digraph DPP_Event_Delivery {
 <codeline><highlight class="normal">sudo<sp/>systemctl<sp/>restart<sp/>apache2</highlight></codeline>
 </programlisting></para>
 </sect3>
-<sect3 id="shardless_1autotoc_md96">
+<sect3 id="shardless_1autotoc_md97">
 <title>Configure Apache Virtual Host</title>
 <para><programlisting filename=".sh"><codeline><highlight class="normal">sudo<sp/>nano<sp/>/etc/apache2/sites-available/discord_bot.conf</highlight></codeline>
 </programlisting></para>
@@ -195,17 +205,17 @@ digraph DPP_Event_Delivery {
 <codeline><highlight class="normal">sudo<sp/>systemctl<sp/>restart<sp/>apache2</highlight></codeline>
 </programlisting></para>
 </sect3>
-<sect3 id="shardless_1autotoc_md97">
+<sect3 id="shardless_1autotoc_md98">
 <title>Enable Let&apos;s Encrypt SSL</title>
 <para><programlisting filename=".sh"><codeline><highlight class="normal">sudo<sp/>certbot<sp/>--apache<sp/>-d<sp/>example.com</highlight></codeline>
 </programlisting></para>
 </sect3>
 </sect2>
-<sect2 id="shardless_1autotoc_md98">
+<sect2 id="shardless_1autotoc_md99">
 <title>Configuring Your Public URL in the Discord Developer Portal</title>
 <para>Finally, to enable your Discord bot to receive interactions such as slash commands, you need to update Discord with the URL you set up above.</para>
 <para>This involves configuring the <bold>Interactions Endpoint URL</bold> in your Discord application&apos;s settings.</para>
-<sect3 id="shardless_1autotoc_md99">
+<sect3 id="shardless_1autotoc_md100">
 <title>Steps to Configure the Interactions Endpoint URL</title>
 <para><orderedlist>
 <listitem><para><bold>Access the Discord Developer Portal</bold>:<itemizedlist>
@@ -237,7 +247,7 @@ digraph DPP_Event_Delivery {
 <para><image type="html" name="webhook-app.png"></image>
 </para>
 </sect3>
-<sect3 id="shardless_1autotoc_md100">
+<sect3 id="shardless_1autotoc_md101">
 <title>Important Considerations</title>
 <para><itemizedlist>
 <listitem><para><bold>Public Accessibility</bold>: Ensure that the URL you provide is publicly accessible over the internet. Discord needs to reach this endpoint to send interaction events.</para>
@@ -248,7 +258,7 @@ digraph DPP_Event_Delivery {
 <para>You can find even more information on Discord&apos;s official documentation on <ulink url="https://discord.com/developers/docs/getting-started#setting-up-an-interaction-endpoint">Setting Up an Interaction Endpoint</ulink>.</para>
 </sect3>
 </sect2>
-<sect2 id="shardless_1autotoc_md101">
+<sect2 id="shardless_1autotoc_md102">
 <title>Further reading/Related pages</title>
 <para><itemizedlist>
 <listitem><para><ref refid="classdpp_1_1cluster_1a954c7dce3dab2786d482890c6c9ad009" kindref="member">dpp::cluster::enable_webhook_server</ref></para>

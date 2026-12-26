@@ -1,5 +1,15 @@
 var NAVTREEINDEX31 =
 {
+"namespacedpp_1_1colors.html#aada6b73e6717a9460c36500a4a734ab0":[9,0,0,1,670],
+"namespacedpp_1_1colors.html#aadcd026664f263a57691c8733f0d0698":[9,0,0,1,460],
+"namespacedpp_1_1colors.html#aae29ed90affecf74e5bfe8d2f8da9418":[9,0,0,1,118],
+"namespacedpp_1_1colors.html#aae5d5f72de307613f5bb0adb39e35115":[9,0,0,1,56],
+"namespacedpp_1_1colors.html#aaea0f6b7def8d54fc9ed2f2867de0b1b":[9,0,0,1,351],
+"namespacedpp_1_1colors.html#aaf4607ce4f675c79bfc65bb8d048ba54":[9,0,0,1,206],
+"namespacedpp_1_1colors.html#aaf5c990993a5b5c400e14f8862577f6b":[9,0,0,1,197],
+"namespacedpp_1_1colors.html#aafae829bb47df9b1a270dabc41f1a8cf":[9,0,0,1,149],
+"namespacedpp_1_1colors.html#aaff17122643616add741e5d839541506":[9,0,0,1,62],
+"namespacedpp_1_1colors.html#ab068f6be16fce9df032e80d86708782b":[9,0,0,1,284],
 "namespacedpp_1_1colors.html#ab0eb7ba4772501c64ae9b1c83bcf9d23":[9,0,0,1,565],
 "namespacedpp_1_1colors.html#ab0f0e0de5f71cec9ee65c1e481012728":[9,0,0,1,581],
 "namespacedpp_1_1colors.html#ab11b8d1771e07f7ab9566d76070bca0a":[9,0,0,1,188],
@@ -239,15 +249,5 @@ var NAVTREEINDEX31 =
 "namespacedpp_1_1detail_1_1event__router.html#af9ce1f09309e4ce5bd9a1fa5efa6e252ada0fab80f6b5030fec3a3ddb74ed5e17":[9,0,0,4,2,1,2],
 "namespacedpp_1_1detail_1_1job.html":[9,0,0,4,3],
 "namespacedpp_1_1detail_1_1promise.html":[9,0,0,4,4],
-"namespacedpp_1_1detail_1_1promise.html#a24e605d077b878cc41f1a218e223534c":[9,0,0,4,4,3],
-"namespacedpp_1_1detail_1_1promise.html#a24e605d077b878cc41f1a218e223534ca27450163ef2c3da5d3884700330b811e":[9,0,0,4,4,3,0],
-"namespacedpp_1_1detail_1_1promise.html#a24e605d077b878cc41f1a218e223534ca4b0b29dd23a8fcd9d2d9d56b720350d3":[9,0,0,4,4,3,2],
-"namespacedpp_1_1detail_1_1promise.html#a24e605d077b878cc41f1a218e223534ca8b1f6b4775b80626e40a148efe0d0c16":[9,0,0,4,4,3,1],
-"namespacedpp_1_1detail_1_1promise.html#a24e605d077b878cc41f1a218e223534cab01a5d668edd403f1d1ef95bc9a3fd50":[9,0,0,4,4,3,3],
-"namespacedpp_1_1detail_1_1promise.html#a24e605d077b878cc41f1a218e223534cadc30c405b3fc54025d33855ed889f001":[9,0,0,4,4,3,4],
-"namespacedpp_1_1detail_1_1promise.html#a24e605d077b878cc41f1a218e223534caf2e4b538012b2246a23c464ecaf0c640":[9,0,0,4,4,3,5],
-"namespacedpp_1_1detail_1_1promise.html#a5fd0e60be4c791b69232a7cb54567c1c":[9,0,0,4,4,2],
-"namespacedpp_1_1detail_1_1promise.html#ac50045a98e93d5672ecd46cb4ec896a2":[9,0,0,4,4,4],
-"namespacedpp_1_1detail_1_1std__coroutine.html":[9,0,0,4,5],
-"namespacedpp_1_1detail_1_1task.html":[9,0,0,4,6]
+"namespacedpp_1_1detail_1_1promise.html#a24e605d077b878cc41f1a218e223534c":[9,0,0,4,4,3]
 };

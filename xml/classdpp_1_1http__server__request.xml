@@ -19,7 +19,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="73" column="27" bodyfile="include/dpp/http_server_request.h" bodystart="73" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="74" column="27" bodyfile="include/dpp/http_server_request.h" bodystart="74" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classdpp_1_1http__server__request_1a2595dde2ce7687c6228f1e78df44b6f3" prot="private" static="no" mutable="no">
         <type>bool</type>
@@ -34,7 +34,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="79" column="6" bodyfile="include/dpp/http_server_request.h" bodystart="79" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="80" column="6" bodyfile="include/dpp/http_server_request.h" bodystart="80" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classdpp_1_1http__server__request_1a483d170974334d6b1ae2993d6d96e1ef" prot="private" static="no" mutable="no">
         <type>std::string</type>
@@ -48,7 +48,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="53" column="13" bodyfile="include/dpp/http_server_request.h" bodystart="53" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="54" column="13" bodyfile="include/dpp/http_server_request.h" bodystart="54" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classdpp_1_1http__server__request_1a17ec5d2d9400b9acfa192a576f7d410d" prot="private" static="no" mutable="no">
         <type><ref refid="namespacedpp_1a4dbbdf54366910bacd95554ccbc705a2" kindref="member">http_headers</ref></type>
@@ -62,7 +62,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="58" column="14" bodyfile="include/dpp/http_server_request.h" bodystart="58" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="59" column="14" bodyfile="include/dpp/http_server_request.h" bodystart="59" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classdpp_1_1http__server__request_1a21dbc858e2cc12d0834e468649ddf1ff" prot="private" static="no" mutable="no">
         <type>std::string</type>
@@ -76,7 +76,37 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="91" column="13" bodyfile="include/dpp/http_server_request.h" bodystart="91" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="110" column="13" bodyfile="include/dpp/http_server_request.h" bodystart="110" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdpp_1_1http__server__request_1a89f043ea821406da9c6a93ca547262c8" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool dpp::http_server_request::response_closed</definition>
+        <argsstring></argsstring>
+        <name>response_closed</name>
+        <initializer>{false}</initializer>
+        <briefdescription>
+<para>True once the connection has been closed. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server_request.h" line="92" column="6" bodyfile="include/dpp/http_server_request.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdpp_1_1http__server__request_1af81daa8bd99e42bef33af8469517ee82" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool dpp::http_server_request::response_deferred</definition>
+        <argsstring></argsstring>
+        <name>response_deferred</name>
+        <initializer>{false}</initializer>
+        <briefdescription>
+<para>True if the handler will submit its response asynchronously. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server_request.h" line="86" column="6" bodyfile="include/dpp/http_server_request.h" bodystart="86" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classdpp_1_1http__server__request_1a2b1e90d97d9d32f6285587b3b53e537d" prot="private" static="no" mutable="no">
         <type><ref refid="namespacedpp_1a4dbbdf54366910bacd95554ccbc705a2" kindref="member">http_headers</ref></type>
@@ -90,7 +120,36 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="68" column="14" bodyfile="include/dpp/http_server_request.h" bodystart="68" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="69" column="14" bodyfile="include/dpp/http_server_request.h" bodystart="69" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdpp_1_1http__server__request_1ad95a44f32fb79f9d0c67eea908e81f9c" prot="private" static="no" mutable="no">
+        <type>std::mutex</type>
+        <definition>std::mutex dpp::http_server_request::response_mutex</definition>
+        <argsstring></argsstring>
+        <name>response_mutex</name>
+        <briefdescription>
+<para>Serialises response submission and socket closure. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server_request.h" line="83" column="12" bodyfile="include/dpp/http_server_request.h" bodystart="83" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdpp_1_1http__server__request_1a467f82ad6efe7c06755a42f35c1bd244" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool dpp::http_server_request::response_submitted</definition>
+        <argsstring></argsstring>
+        <name>response_submitted</name>
+        <initializer>{false}</initializer>
+        <briefdescription>
+<para>True once a response has been submitted. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server_request.h" line="89" column="6" bodyfile="include/dpp/http_server_request.h" bodystart="89" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classdpp_1_1http__server__request_1aec9351973219e9cea8de6cd3e74ba550" prot="private" static="no" mutable="no">
         <type>time_t</type>
@@ -104,7 +163,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="63" column="8" bodyfile="include/dpp/http_server_request.h" bodystart="63" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="64" column="8" bodyfile="include/dpp/http_server_request.h" bodystart="64" bodyend="-1"/>
       </memberdef>
       </sectiondef>
       <sectiondef kind="protected-attrib">
@@ -262,7 +321,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="103" column="13" bodyfile="include/dpp/http_server_request.h" bodystart="103" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="122" column="13" bodyfile="include/dpp/http_server_request.h" bodystart="122" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classdpp_1_1ssl__connection_1addf00646298eba9176a675bba7269f27" prot="protected" static="no" mutable="no">
         <type>bool</type>
@@ -319,7 +378,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="98" column="13" bodyfile="include/dpp/http_server_request.h" bodystart="98" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="117" column="13" bodyfile="include/dpp/http_server_request.h" bodystart="117" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classdpp_1_1ssl__connection_1abd9c3cf6150d3c7e2badd12829437207" prot="protected" static="no" mutable="no">
         <type><ref refid="namespacedpp_1acfb6805855456fe93068c474c8f977c7" kindref="member">dpp::socket</ref></type>
@@ -390,7 +449,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="108" column="12" bodyfile="include/dpp/http_server_request.h" bodystart="108" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="127" column="12" bodyfile="include/dpp/http_server_request.h" bodystart="127" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classdpp_1_1http__server__request_1a96b67a3962a47387d3ab04be693afad1" prot="protected" static="no" mutable="no">
         <type>uint16_t</type>
@@ -405,7 +464,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="113" column="10" bodyfile="include/dpp/http_server_request.h" bodystart="113" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="132" column="10" bodyfile="include/dpp/http_server_request.h" bodystart="132" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classdpp_1_1ssl__connection_1a69e9248f431daf428683b1152c05b1a6" prot="protected" static="no" mutable="no">
         <type>bool</type>
@@ -465,7 +524,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="181" column="10" bodyfile="include/dpp/http_server_request.h" bodystart="181" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="209" column="10" bodyfile="include/dpp/http_server_request.h" bodystart="209" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classdpp_1_1ssl__connection_1aaba3255abd8ec8e94d1781771cfc9acb" prot="public" static="no" mutable="no">
         <type>bool</type>
@@ -535,7 +594,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="146" column="6" bodyfile="include/dpp/http_server_request.h" bodystart="146" bodyend="-1"/>
+        <location file="include/dpp/http_server_request.h" line="174" column="6" bodyfile="include/dpp/http_server_request.h" bodystart="174" bodyend="-1"/>
       </memberdef>
       </sectiondef>
       <sectiondef kind="private-func">
@@ -551,7 +610,24 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="86" column="6"/>
+        <location file="include/dpp/http_server_request.h" line="105" column="6"/>
+      </memberdef>
+      <memberdef kind="function" id="classdpp_1_1http__server__request_1ac25377657a607b1feea557dee10f083d" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool dpp::http_server_request::submit_response</definition>
+        <argsstring>()</argsstring>
+        <name>submit_response</name>
+        <briefdescription>
+<para>Submit the response with response_mutex held. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>True if the response was queued </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server_request.h" line="98" column="6"/>
       </memberdef>
       </sectiondef>
       <sectiondef kind="protected-func">
@@ -568,7 +644,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="118" column="14"/>
+        <location file="include/dpp/http_server_request.h" line="137" column="14"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1ssl__connection_1a74d9da0f1f0c5feb46ed0995bd7d2e05" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -636,7 +712,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="140" column="6"/>
+        <location file="include/dpp/http_server_request.h" line="159" column="6"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1ac0a516b0c87edbed7a5772854e798ca2" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>uint64_t</type>
@@ -650,7 +726,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="133" column="11"/>
+        <location file="include/dpp/http_server_request.h" line="152" column="11"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1abaeb04ec5dc74da887635db5c010fdbb" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>uint64_t</type>
@@ -664,7 +740,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="128" column="11"/>
+        <location file="include/dpp/http_server_request.h" line="147" column="11"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1a89070e1f8e6757223883f647a45d7813" prot="protected" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
@@ -679,7 +755,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="123" column="6"/>
+        <location file="include/dpp/http_server_request.h" line="142" column="6"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1ssl__connection_1a054f295eb004fb9abbd987969b34f4bb" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -852,7 +928,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="195" column="9"/>
+        <location file="include/dpp/http_server_request.h" line="223" column="9"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1a98769016320547afcc9d0e9c60902ff2" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type></type>
@@ -866,7 +942,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="200" column="17"/>
+        <location file="include/dpp/http_server_request.h" line="228" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1a187b7a0ffb65635d9f56591f400b6308" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
@@ -881,7 +957,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="212" column="22"/>
+        <location file="include/dpp/http_server_request.h" line="240" column="22"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1ssl__connection_1acdd1152134b624d18a9e82162e64bafe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -910,6 +986,20 @@
         <inbodydescription>
         </inbodydescription>
         <location file="include/dpp/sslconnection.h" line="392" column="6"/>
+      </memberdef>
+      <memberdef kind="function" id="classdpp_1_1http__server__request_1a93e83d0452eaa1b8ed1731c4350d63c2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void dpp::http_server_request::defer_response</definition>
+        <argsstring>()</argsstring>
+        <name>defer_response</name>
+        <briefdescription>
+<para>Disable automatic response submission when the handler returns. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server_request.h" line="163" column="6"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1ssl__connection_1a3f8164696a6ffedcf9db89b7b4a2ea6d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1026,7 +1116,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="228" column="20"/>
+        <location file="include/dpp/http_server_request.h" line="256" column="20"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1a459c8c8a1082373887e55d7e87b91d46" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>size_t</type>
@@ -1056,7 +1146,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="236" column="9"/>
+        <location file="include/dpp/http_server_request.h" line="264" column="9"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1aee6a30ff3c8753b6a6841d2422e970d2" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::list&lt; std::string &gt;</type>
@@ -1086,7 +1176,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="244" column="12"/>
+        <location file="include/dpp/http_server_request.h" line="272" column="12"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1a3a435a70b9b0d729073c3dec38e8c20e" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::multimap&lt; std::string, std::string &gt;</type>
@@ -1103,7 +1193,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="251" column="16"/>
+        <location file="include/dpp/http_server_request.h" line="279" column="16"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1aa845f5a5674049b487804095402ce968" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
@@ -1119,7 +1209,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="152" column="13"/>
+        <location file="include/dpp/http_server_request.h" line="180" column="13"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1a4c7c7a69b993eba559959cfae599a6f1" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
@@ -1136,7 +1226,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="170" column="13"/>
+        <location file="include/dpp/http_server_request.h" line="198" column="13"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1aa8eccc3346b34b751869e732975985c5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
@@ -1150,7 +1240,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="279" column="14"/>
+        <location file="include/dpp/http_server_request.h" line="307" column="14"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1ab27be4b58d0f3f3834436e1325aabe45" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
@@ -1167,7 +1257,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="164" column="13"/>
+        <location file="include/dpp/http_server_request.h" line="192" column="13"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1af190f268bfbbef3dd33ce571aea9f724" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespacedpp_1aaaa159f13811e8d13973c2794e171091" kindref="member">http_state</ref></type>
@@ -1184,7 +1274,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="158" column="12"/>
+        <location file="include/dpp/http_server_request.h" line="186" column="12"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1a99eeb4b81c8491fcde911cfd433394aa" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>uint16_t</type>
@@ -1201,7 +1291,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="176" column="10"/>
+        <location file="include/dpp/http_server_request.h" line="204" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1ssl__connection_1a3cc296231589356506a103ad8c7eee74" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>uint64_t</type>
@@ -1247,7 +1337,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="207" column="22"/>
+        <location file="include/dpp/http_server_request.h" line="235" column="22"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1ssl__connection_1af7e21fef92907780581d04c8f98bf9b6" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
         <type>void</type>
@@ -1427,7 +1517,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="217" column="14"/>
+        <location file="include/dpp/http_server_request.h" line="245" column="14"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1ssl__connection_1aa29f339d46eb0d32ba74c341d25bbcb4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1452,6 +1542,23 @@
         <inbodydescription>
         </inbodydescription>
         <location file="include/dpp/sslconnection.h" line="352" column="6"/>
+      </memberdef>
+      <memberdef kind="function" id="classdpp_1_1http__server__request_1abe6bf367696e2daabbf674193a8d8be4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool dpp::http_server_request::send_response</definition>
+        <argsstring>()</argsstring>
+        <name>send_response</name>
+        <briefdescription>
+<para>Submit the response after a deferred handler has finished preparing it. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>True if the response was queued, false if already submitted or closed. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/http_server_request.h" line="169" column="6"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1aaa8949dd0caab303dc3ec3300e865332" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classdpp_1_1http__server__request" kindref="compound">http_server_request</ref> &amp;</type>
@@ -1479,7 +1586,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="266" column="21"/>
+        <location file="include/dpp/http_server_request.h" line="294" column="21"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1aac1be92d137abece865a832a5a6a6873" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classdpp_1_1http__server__request" kindref="compound">http_server_request</ref> &amp;</type>
@@ -1521,7 +1628,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="259" column="21"/>
+        <location file="include/dpp/http_server_request.h" line="287" column="21"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1http__server__request_1a3d5596e2e6097addc26e3c6047cbd6c2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classdpp_1_1http__server__request" kindref="compound">http_server_request</ref> &amp;</type>
@@ -1549,7 +1656,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/http_server_request.h" line="274" column="21"/>
+        <location file="include/dpp/http_server_request.h" line="302" column="21"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1ssl__connection_1ae0fe670d8829bcfe600856a4c4adee00" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1883,7 +1990,7 @@
         <label>websocket_protocol_t</label>
       </node>
     </collaborationgraph>
-    <location file="include/dpp/http_server_request.h" line="49" column="1" bodyfile="include/dpp/http_server_request.h" bodystart="49" bodyend="280"/>
+    <location file="include/dpp/http_server_request.h" line="50" column="1" bodyfile="include/dpp/http_server_request.h" bodystart="50" bodyend="308"/>
     <listofallmembers>
       <member refid="classdpp_1_1ssl__connection_1a4a8b48487e16cefed1f12821f64fa5e8" prot="protected" virt="non-virtual"><scope>dpp::http_server_request</scope><name>buffer</name></member>
       <member refid="classdpp_1_1ssl__connection_1a8715f4363a7c5ef7ddc5439d5ff2394a" prot="protected" virt="non-virtual"><scope>dpp::http_server_request</scope><name>bytes_in</name></member>
@@ -1895,6 +2002,7 @@
       <member refid="classdpp_1_1ssl__connection_1a0d85356b40ea02323cc161af4f5467fc" prot="protected" virt="non-virtual"><scope>dpp::http_server_request</scope><name>connect_retries</name></member>
       <member refid="classdpp_1_1ssl__connection_1acf9eb0208d63e142a421f7f778b3a939" prot="protected" virt="non-virtual"><scope>dpp::http_server_request</scope><name>connected</name></member>
       <member refid="classdpp_1_1http__server__request_1a1f90e215a7ee75dc033fe781434280fd" prot="public" virt="non-virtual"><scope>dpp::http_server_request</scope><name>content_length</name></member>
+      <member refid="classdpp_1_1http__server__request_1a93e83d0452eaa1b8ed1731c4350d63c2" prot="public" virt="non-virtual"><scope>dpp::http_server_request</scope><name>defer_response</name></member>
       <member refid="classdpp_1_1ssl__connection_1a74d9da0f1f0c5feb46ed0995bd7d2e05" prot="protected" virt="non-virtual"><scope>dpp::http_server_request</scope><name>do_raw_trace</name></member>
       <member refid="classdpp_1_1ssl__connection_1a3f8164696a6ffedcf9db89b7b4a2ea6d" prot="public" virt="non-virtual"><scope>dpp::http_server_request</scope><name>enable_raw_tracing</name></member>
       <member refid="classdpp_1_1ssl__connection_1a0280da10d2cc431ecbe9051b1aa7d1d9" prot="protected" virt="non-virtual"><scope>dpp::http_server_request</scope><name>error_message</name></member>
@@ -1943,7 +2051,12 @@
       <member refid="classdpp_1_1http__server__request_1a17ec5d2d9400b9acfa192a576f7d410d" prot="private" virt="non-virtual"><scope>dpp::http_server_request</scope><name>request_headers</name></member>
       <member refid="classdpp_1_1http__server__request_1a722013f3c3816d1a79c08106ce54d78a" prot="protected" virt="non-virtual"><scope>dpp::http_server_request</scope><name>request_type</name></member>
       <member refid="classdpp_1_1http__server__request_1a21dbc858e2cc12d0834e468649ddf1ff" prot="private" virt="non-virtual"><scope>dpp::http_server_request</scope><name>response_body</name></member>
+      <member refid="classdpp_1_1http__server__request_1a89f043ea821406da9c6a93ca547262c8" prot="private" virt="non-virtual"><scope>dpp::http_server_request</scope><name>response_closed</name></member>
+      <member refid="classdpp_1_1http__server__request_1af81daa8bd99e42bef33af8469517ee82" prot="private" virt="non-virtual"><scope>dpp::http_server_request</scope><name>response_deferred</name></member>
       <member refid="classdpp_1_1http__server__request_1a2b1e90d97d9d32f6285587b3b53e537d" prot="private" virt="non-virtual"><scope>dpp::http_server_request</scope><name>response_headers</name></member>
+      <member refid="classdpp_1_1http__server__request_1ad95a44f32fb79f9d0c67eea908e81f9c" prot="private" virt="non-virtual"><scope>dpp::http_server_request</scope><name>response_mutex</name></member>
+      <member refid="classdpp_1_1http__server__request_1a467f82ad6efe7c06755a42f35c1bd244" prot="private" virt="non-virtual"><scope>dpp::http_server_request</scope><name>response_submitted</name></member>
+      <member refid="classdpp_1_1http__server__request_1abe6bf367696e2daabbf674193a8d8be4" prot="public" virt="non-virtual"><scope>dpp::http_server_request</scope><name>send_response</name></member>
       <member refid="classdpp_1_1http__server__request_1aaa8949dd0caab303dc3ec3300e865332" prot="public" virt="non-virtual"><scope>dpp::http_server_request</scope><name>set_response_body</name></member>
       <member refid="classdpp_1_1http__server__request_1aac1be92d137abece865a832a5a6a6873" prot="public" virt="non-virtual"><scope>dpp::http_server_request</scope><name>set_response_header</name></member>
       <member refid="classdpp_1_1http__server__request_1a3d5596e2e6097addc26e3c6047cbd6c2" prot="public" virt="non-virtual"><scope>dpp::http_server_request</scope><name>set_status</name></member>
@@ -1957,6 +2070,7 @@
       <member refid="classdpp_1_1ssl__connection_1a054f295eb004fb9abbd987969b34f4bb" prot="protected" virt="non-virtual"><scope>dpp::http_server_request</scope><name>start_connecting</name></member>
       <member refid="classdpp_1_1http__server__request_1a505beeadc243ce7be7fd2deb557e5229" prot="protected" virt="non-virtual"><scope>dpp::http_server_request</scope><name>state</name></member>
       <member refid="classdpp_1_1http__server__request_1a96b67a3962a47387d3ab04be693afad1" prot="protected" virt="non-virtual"><scope>dpp::http_server_request</scope><name>status</name></member>
+      <member refid="classdpp_1_1http__server__request_1ac25377657a607b1feea557dee10f083d" prot="private" virt="non-virtual"><scope>dpp::http_server_request</scope><name>submit_response</name></member>
       <member refid="classdpp_1_1ssl__connection_1a69e9248f431daf428683b1152c05b1a6" prot="protected" virt="non-virtual"><scope>dpp::http_server_request</scope><name>tcp_connect_done</name></member>
       <member refid="classdpp_1_1http__server__request_1af0baab2d9dc60dc9f9d1c010cec3d049" prot="public" virt="non-virtual"><scope>dpp::http_server_request</scope><name>timed_out</name></member>
       <member refid="classdpp_1_1http__server__request_1aec9351973219e9cea8de6cd3e74ba550" prot="private" virt="non-virtual"><scope>dpp::http_server_request</scope><name>timeout</name></member>

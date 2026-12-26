@@ -42,6 +42,7 @@ var structdpp_1_1interaction__create__t =
     [ "reply", "structdpp_1_1interaction__create__t.html#aa5fcd66cf01e5dbce8f5ec921a58db63", null ],
     [ "reply", "structdpp_1_1interaction__create__t.html#a946783aee86efa1f18c4d7ceb0e07313", null ],
     [ "set_queued_response", "structdpp_1_1interaction__create__t.html#a5d7f9da2fc4c0a1e8691be98e65924e4", null ],
+    [ "set_response_callback", "structdpp_1_1interaction__create__t.html#a1f127cfed9de690b66d09389c53a94e0", null ],
     [ "success", "structdpp_1_1interaction__create__t.html#aedc798f5c46e0ebe18b98917028e550b", null ],
     [ "thinking", "structdpp_1_1interaction__create__t.html#ab0c0133ac861e7752cd700903303b7fb", null ],
     [ "cancelled", "structdpp_1_1interaction__create__t.html#a6cd7044ce4450c62ccd77f5f223ac9d6", null ],

@@ -143,6 +143,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:acdd1152134b624d18a9e82162e64bafe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classdpp_1_1ssl__connection.html#acdd1152134b624d18a9e82162e64bafe">complete_handshake</a> (const struct <a class="el" href="structdpp_1_1socket__events.html">socket_events</a> *ev)</td></tr>
 <tr class="memdesc:acdd1152134b624d18a9e82162e64bafe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called while SSL handshake is in progress. If the handshake completes, the state of the socket is progressed to an established state.  <a href="classdpp_1_1ssl__connection.html#acdd1152134b624d18a9e82162e64bafe">More...</a><br /></td></tr>
 <tr class="separator:acdd1152134b624d18a9e82162e64bafe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93e83d0452eaa1b8ed1731c4350d63c2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classdpp_1_1http__server__request.html#a93e83d0452eaa1b8ed1731c4350d63c2">defer_response</a> ()</td></tr>
+<tr class="memdesc:a93e83d0452eaa1b8ed1731c4350d63c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disable automatic response submission when the handler returns.  <a href="classdpp_1_1http__server__request.html#a93e83d0452eaa1b8ed1731c4350d63c2">More...</a><br /></td></tr>
+<tr class="separator:a93e83d0452eaa1b8ed1731c4350d63c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3f8164696a6ffedcf9db89b7b4a2ea6d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classdpp_1_1ssl__connection.html#a3f8164696a6ffedcf9db89b7b4a2ea6d">enable_raw_tracing</a> ()</td></tr>
 <tr class="memdesc:a3f8164696a6ffedcf9db89b7b4a2ea6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">For low-level debugging, calling this function will enable low level I/O logging for this connection to the logger. This can be very loud, and output a lot of data, so only enable it selectively where you need it.  <a href="classdpp_1_1ssl__connection.html#a3f8164696a6ffedcf9db89b7b4a2ea6d">More...</a><br /></td></tr>
 <tr class="separator:a3f8164696a6ffedcf9db89b7b4a2ea6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -211,6 +214,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa29f339d46eb0d32ba74c341d25bbcb4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classdpp_1_1ssl__connection.html#aa29f339d46eb0d32ba74c341d25bbcb4">read_loop</a> ()</td></tr>
 <tr class="memdesc:aa29f339d46eb0d32ba74c341d25bbcb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set up non blocking I/O and configure on_read, on_write and on_error.  <a href="classdpp_1_1ssl__connection.html#aa29f339d46eb0d32ba74c341d25bbcb4">More...</a><br /></td></tr>
 <tr class="separator:aa29f339d46eb0d32ba74c341d25bbcb4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe6bf367696e2daabbf674193a8d8be4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classdpp_1_1http__server__request.html#abe6bf367696e2daabbf674193a8d8be4">send_response</a> ()</td></tr>
+<tr class="memdesc:abe6bf367696e2daabbf674193a8d8be4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Submit the response after a deferred handler has finished preparing it.  <a href="classdpp_1_1http__server__request.html#abe6bf367696e2daabbf674193a8d8be4">More...</a><br /></td></tr>
+<tr class="separator:abe6bf367696e2daabbf674193a8d8be4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaa8949dd0caab303dc3ec3300e865332"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classdpp_1_1http__server__request.html">http_server_request</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classdpp_1_1http__server__request.html#aaa8949dd0caab303dc3ec3300e865332">set_response_body</a> (const std::string &amp;new_content)</td></tr>
 <tr class="memdesc:aaa8949dd0caab303dc3ec3300e865332"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the response content.  <a href="classdpp_1_1http__server__request.html#aaa8949dd0caab303dc3ec3300e865332">More...</a><br /></td></tr>
 <tr class="separator:aaa8949dd0caab303dc3ec3300e865332"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -539,6 +545,25 @@ A request must be owned by a std::shared_ptr (as <a class="el" href="structdpp_1
 <p>Start the connection. </p>
 
 <p>Reimplemented from <a class="el" href="classdpp_1_1ssl__connection.html#ab062ff5c67a4a3f8021b212bbd040aca">dpp::ssl_connection</a>.</p>
+
+</div>
+</div>
+<a id="a93e83d0452eaa1b8ed1731c4350d63c2" name="a93e83d0452eaa1b8ed1731c4350d63c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93e83d0452eaa1b8ed1731c4350d63c2">&#9670;&nbsp;</a></span>defer_response()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void dpp::http_server_request::defer_response </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Disable automatic response submission when the handler returns. </p>
 
 </div>
 </div>
@@ -1376,6 +1401,26 @@ A request must be owned by a std::shared_ptr (as <a class="el" href="structdpp_1
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="abe6bf367696e2daabbf674193a8d8be4" name="abe6bf367696e2daabbf674193a8d8be4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe6bf367696e2daabbf674193a8d8be4">&#9670;&nbsp;</a></span>send_response()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool dpp::http_server_request::send_response </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Submit the response after a deferred handler has finished preparing it. </p>
+<dl class="section return"><dt>Returns</dt><dd>True if the response was queued, false if already submitted or closed. </dd></dl>
 
 </div>
 </div>

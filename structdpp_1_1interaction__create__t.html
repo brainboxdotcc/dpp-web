@@ -99,6 +99,7 @@ $(document).ready(function(){initNavTree('structdpp_1_1interaction__create__t.ht
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="structdpp_1_1interaction__create__t-members.html">List of all members</a>  </div>
@@ -253,8 +254,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a946783aee86efa1f18c4d7ceb0e07313"><td class="mdescLeft">&#160;</td><td class="mdescRight">Send a reply for this interaction.  <a href="structdpp_1_1interaction__create__t.html#a946783aee86efa1f18c4d7ceb0e07313">More...</a><br /></td></tr>
 <tr class="separator:a946783aee86efa1f18c4d7ceb0e07313"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5d7f9da2fc4c0a1e8691be98e65924e4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1interaction__create__t.html#a5d7f9da2fc4c0a1e8691be98e65924e4">set_queued_response</a> (const std::string &amp;response) const</td></tr>
-<tr class="memdesc:a5d7f9da2fc4c0a1e8691be98e65924e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">If this interaction is created from a webhook server, it fills this value with a JSON string which is sent as the HTTP response. This is thread local so that it is preserved when the event is copied, we guarantee that the request/response is in the same thread so this will always be valid.  <a href="structdpp_1_1interaction__create__t.html#a5d7f9da2fc4c0a1e8691be98e65924e4">More...</a><br /></td></tr>
+<tr class="memdesc:a5d7f9da2fc4c0a1e8691be98e65924e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">If this interaction is created from a webhook server, it fills this value with a JSON string which is sent as the HTTP response. The response state is shared by copies of the event and survives coroutine suspension.  <a href="structdpp_1_1interaction__create__t.html#a5d7f9da2fc4c0a1e8691be98e65924e4">More...</a><br /></td></tr>
 <tr class="separator:a5d7f9da2fc4c0a1e8691be98e65924e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1f127cfed9de690b66d09389c53a94e0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1interaction__create__t.html#a1f127cfed9de690b66d09389c53a94e0">set_response_callback</a> (std::function&lt; bool(const std::string &amp;)&gt; completion)</td></tr>
+<tr class="memdesc:a1f127cfed9de690b66d09389c53a94e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the webhook response delivery callback before dispatch.  <a href="structdpp_1_1interaction__create__t.html#a1f127cfed9de690b66d09389c53a94e0">More...</a><br /></td></tr>
+<tr class="separator:a1f127cfed9de690b66d09389c53a94e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aedc798f5c46e0ebe18b98917028e550b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structdpp_1_1confirmation__callback__t.html">confirmation_callback_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdpp_1_1interaction__create__t.html#aedc798f5c46e0ebe18b98917028e550b">success</a> () const</td></tr>
 <tr class="memdesc:aedc798f5c46e0ebe18b98917028e550b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a generic http success confirmation.  <a href="structdpp_1_1interaction__create__t.html#aedc798f5c46e0ebe18b98917028e550b">More...</a><br /></td></tr>
 <tr class="separator:aedc798f5c46e0ebe18b98917028e550b"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1582,10 +1586,36 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>If this interaction is created from a webhook server, it fills this value with a JSON string which is sent as the HTTP response. This is thread local so that it is preserved when the event is copied, we guarantee that the request/response is in the same thread so this will always be valid. </p>
+<p>If this interaction is created from a webhook server, it fills this value with a JSON string which is sent as the HTTP response. The response state is shared by copies of the event and survives coroutine suspension. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">response</td><td>response to set </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1f127cfed9de690b66d09389c53a94e0" name="a1f127cfed9de690b66d09389c53a94e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f127cfed9de690b66d09389c53a94e0">&#9670;&nbsp;</a></span>set_response_callback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void dpp::interaction_create_t::set_response_callback </td>
+          <td>(</td>
+          <td class="paramtype">std::function&lt; bool(const std::string &amp;)&gt;&#160;</td>
+          <td class="paramname"><em>completion</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set the webhook response delivery callback before dispatch. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">completion</td><td>Callback receiving the initial response </td></tr>
   </table>
   </dd>
 </dl>

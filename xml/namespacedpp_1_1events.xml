@@ -103,7 +103,97 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/dispatcher.h" line="74" column="24" declfile="include/dpp/dispatcher.h" declline="74" declcolumn="24"/>
+        <location file="include/dpp/dispatcher.h" line="76" column="24" declfile="include/dpp/dispatcher.h" declline="76" declcolumn="24"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedpp_1_1events_1a9f8d433f17cecee9b20e20876469c2a6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::string DPP_EXPORT</type>
+        <definition>std::string DPP_EXPORT dpp::events::internal_handle_interaction_async</definition>
+        <argsstring>(cluster *creator, uint16_t shard_id, json &amp;d, const std::string &amp;raw, bool from_webhook, std::function&lt; bool(const std::string &amp;)&gt; completion)</argsstring>
+        <name>internal_handle_interaction_async</name>
+        <param>
+          <type><ref refid="classdpp_1_1cluster" kindref="compound">cluster</ref> *</type>
+          <declname>creator</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>shard_id</declname>
+        </param>
+        <param>
+          <type><ref refid="namespacedpp_1ae9134a9d8edf8adcb87e979bb7a7343e" kindref="member">json</ref> &amp;</type>
+          <declname>d</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>raw</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>from_webhook</declname>
+        </param>
+        <param>
+          <type>std::function&lt; bool(const std::string &amp;)&gt;</type>
+          <declname>completion</declname>
+        </param>
+        <briefdescription>
+<para>Dispatch an interaction with asynchronous webhook response delivery. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>creator</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Owning cluster </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>shard_id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Shard ID </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>d</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Interaction JSON </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>raw</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Raw event JSON </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>from_webhook</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>True for webhook interactions </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>completion</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Callback receiving the initial response </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Immediate response, if available </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/dispatcher.h" line="87" column="24" declfile="include/dpp/dispatcher.h" declline="87" declcolumn="24"/>
       </memberdef>
       </sectiondef>
     <briefdescription>
@@ -156,6 +246,6 @@
 </simplesect>
 </para>
     </detaileddescription>
-    <location file="include/dpp/dispatcher.h" line="73" column="1"/>
+    <location file="include/dpp/dispatcher.h" line="75" column="1"/>
   </compounddef>
 </doxygen>

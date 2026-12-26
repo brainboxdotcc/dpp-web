@@ -102,23 +102,23 @@ $(document).ready(function(){initNavTree('buildhaiku.html',''); initResizable();
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><dl class="section note"><dt>Note</dt><dd>You might not need to build a copy of the library for Haiku - a precompiled hpkg binary for x86_64 is provided in the GitHub version releases. Unless you wish to submit fixes and enhancements to the library itself you should have an easier time installing the precompiled version instead.</dd></dl>
-<h2><a class="anchor" id="autotoc_md112"></a>
+<h2><a class="anchor" id="autotoc_md113"></a>
 1. Build Source Code</h2>
 <div class="fragment"><div class="line">cmake -B ./build</div>
 <div class="line">cmake --build ./build -j8</div>
 </div><!-- fragment --><p >Replace the number after <code>-j</code> with a number suitable for your setup, usually the same as the number of cores on your machine. <code>cmake</code> will fetch any dependencies that are required for you and ensure they are compiled alongside the library.</p>
-<h2><a class="anchor" id="autotoc_md113"></a>
+<h2><a class="anchor" id="autotoc_md114"></a>
 2. Install to /boot/system/non-packaged/include and /boot/system/non-packaged/lib</h2>
 <dl class="section note"><dt>Note</dt><dd>Because Haiku doesn't allow installing to /boot/system for non-packaged libraries (reserved for hpkg-packages) we have to explicitely tell cmake to use Haiku's non-packaged directory</dd></dl>
 <div class="fragment"><div class="line">cd build</div>
 <div class="line">cmake .. -DCMAKE_INSTALL_PREFIX=&quot;$(finddir B_SYSTEM_NONPACKAGED_DIRECTORY)&quot;</div>
 <div class="line">make install</div>
-</div><!-- fragment --><h2><a class="anchor" id="autotoc_md114"></a>
+</div><!-- fragment --><h2><a class="anchor" id="autotoc_md115"></a>
 3. Installation to a Different Directory</h2>
 <p >If you want to install the library, its dependencies, and header files to a different directory, specify this directory when running <code>cmake</code>:</p>
 <div class="fragment"><div class="line">cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install</div>
 </div><!-- fragment --><p >Then once the build is complete, run <code>make install</code> to install to the location you specified.</p>
-<h2><a class="anchor" id="autotoc_md115"></a>
+<h2><a class="anchor" id="autotoc_md116"></a>
 4. Using the Library</h2>
 <p >Once installed to the <code>/boot/system/non-packaged</code> directory, you can make use of the library in standalone programs simply by including it and linking to it:</p>
 <dl class="section note"><dt>Note</dt><dd>We explicitely tell the compiler to search in <code>/boot/system/non-packaged</code> to make sure that even if <code>/boot/system/non-packaged</code> isn't searched by default, our program still compiles.</dd></dl>

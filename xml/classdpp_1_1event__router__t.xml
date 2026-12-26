@@ -222,7 +222,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="354" column="6" bodyfile="include/dpp/event_router.h" bodystart="354" bodyend="358"/>
+        <location file="include/dpp/event_router.h" line="365" column="6" bodyfile="include/dpp/event_router.h" bodystart="365" bodyend="369"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1a11d4ed56a2b579428a26ae77ac418854" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -250,43 +250,89 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="366" column="6" bodyfile="include/dpp/event_router.h" bodystart="366" bodyend="370"/>
+        <location file="include/dpp/event_router.h" line="377" column="6" bodyfile="include/dpp/event_router.h" bodystart="377" bodyend="381"/>
       </memberdef>
-      <memberdef kind="function" id="classdpp_1_1event__router__t_1a493534366b5897f60f37c61b9faf454e" prot="protected" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classdpp_1_1event__router__t_1a996ff59403ad0e14dae1eae511fa8327" prot="protected" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>void dpp::event_router_t&lt; T &gt;::handle</definition>
-        <argsstring>(const T &amp;event) const</argsstring>
+        <argsstring>(const T &amp;event, std::function&lt; void()&gt; completion={}) const</argsstring>
         <name>handle</name>
         <param>
           <type>const T &amp;</type>
           <declname>event</declname>
         </param>
+        <param>
+          <type>std::function&lt; void()&gt;</type>
+          <declname>completion</declname>
+          <defval>{}</defval>
+        </param>
         <briefdescription>
 <para>Handle an event. This function should only be used without coro enabled, otherwise use handle_coro. </para>
         </briefdescription>
         <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Event to dispatch </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>completion</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Optional callback after all handlers finish </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="297" column="6" bodyfile="include/dpp/event_router.h" bodystart="297" bodyend="312"/>
+        <location file="include/dpp/event_router.h" line="299" column="6" bodyfile="include/dpp/event_router.h" bodystart="299" bodyend="318"/>
       </memberdef>
-      <memberdef kind="function" id="classdpp_1_1event__router__t_1a7870d7eac66020245fa0b35b12852147" prot="protected" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="classdpp_1_1event__router__t_1a22f0212ee34a6e27f8a240199492ece2" prot="protected" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="structdpp_1_1job" kindref="compound">dpp::job</ref></type>
         <definition>dpp::job dpp::event_router_t&lt; T &gt;::handle_coro</definition>
-        <argsstring>(T event) const</argsstring>
+        <argsstring>(T event, std::function&lt; void()&gt; completion={}) const</argsstring>
         <name>handle_coro</name>
         <param>
           <type>T</type>
           <declname>event</declname>
         </param>
+        <param>
+          <type>std::function&lt; void()&gt;</type>
+          <declname>completion</declname>
+          <defval>{}</defval>
+        </param>
         <briefdescription>
 <para>Handle an event as a coroutine, ensuring the lifetime of the event object. </para>
         </briefdescription>
         <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Event to dispatch </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>completion</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Optional callback after all handlers finish </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="318" column="10" bodyfile="include/dpp/event_router.h" bodystart="318" bodyend="343"/>
+        <location file="include/dpp/event_router.h" line="326" column="10" bodyfile="include/dpp/event_router.h" bodystart="326" bodyend="354"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1a67fa825b406bca67e2f7972f1428c597" prot="protected" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -316,7 +362,7 @@
 <para>If state == none (was never awaited), do nothing If state == waiting, prevent resumption, resume on our end If state == resuming || cancelling, ignore</para>
 <para>Technically only cancelling || waiting should be possible here We do this by trying to exchange &quot;waiting&quot; with &quot;resuming&quot;. If that returns false, this is presumed to be &quot;cancelling&quot;</para>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="377" column="6" bodyfile="include/dpp/event_router.h" bodystart="377" bodyend="412"/>
+        <location file="include/dpp/event_router.h" line="388" column="6" bodyfile="include/dpp/event_router.h" bodystart="388" bodyend="423"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1a5a344ce973c4428d889d11c5f35bea74" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -361,7 +407,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="419" column="1"/>
+        <location file="include/dpp/event_router.h" line="430" column="1"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1a17b89d58a79e87083b060a9c0800a8c5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
@@ -385,7 +431,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="427" column="1" bodyfile="include/dpp/event_router.h" bodystart="427" bodyend="443"/>
+        <location file="include/dpp/event_router.h" line="438" column="1" bodyfile="include/dpp/event_router.h" bodystart="438" bodyend="454"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1a636ce010bc662fd3d8c93a538786fc07" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
@@ -420,7 +466,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="596" column="15"/>
+        <location file="include/dpp/event_router.h" line="633" column="15"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1a8099d8f317b52a9e9a2e5c6b248a73a3" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -448,7 +494,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="451" column="6" bodyfile="include/dpp/event_router.h" bodystart="451" bodyend="457"/>
+        <location file="include/dpp/event_router.h" line="462" column="6" bodyfile="include/dpp/event_router.h" bodystart="462" bodyend="468"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1a36d1120fa6ea95b44bd34cdf8cdcf9d4" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -476,7 +522,87 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="465" column="6" bodyfile="include/dpp/event_router.h" bodystart="465" bodyend="471"/>
+        <location file="include/dpp/event_router.h" line="476" column="6" bodyfile="include/dpp/event_router.h" bodystart="476" bodyend="482"/>
+      </memberdef>
+      <memberdef kind="function" id="classdpp_1_1event__router__t_1a78e37ac57440305dfb5c3d084aa28249" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void dpp::event_router_t&lt; T &gt;::call_with_completion</definition>
+        <argsstring>(const T &amp;event, std::function&lt; void()&gt; completion) const</argsstring>
+        <name>call_with_completion</name>
+        <param>
+          <type>const T &amp;</type>
+          <declname>event</declname>
+        </param>
+        <param>
+          <type>std::function&lt; void()&gt;</type>
+          <declname>completion</declname>
+        </param>
+        <briefdescription>
+<para>Dispatch an event and notify when all handlers have completed. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Event to dispatch </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>completion</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Completion callback </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/event_router.h" line="489" column="6" bodyfile="include/dpp/event_router.h" bodystart="489" bodyend="495"/>
+      </memberdef>
+      <memberdef kind="function" id="classdpp_1_1event__router__t_1a8cfe1fd89586911f461d6182dd7a5dc9" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void dpp::event_router_t&lt; T &gt;::call_with_completion</definition>
+        <argsstring>(T &amp;&amp;event, std::function&lt; void()&gt; completion) const</argsstring>
+        <name>call_with_completion</name>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>event</declname>
+        </param>
+        <param>
+          <type>std::function&lt; void()&gt;</type>
+          <declname>completion</declname>
+        </param>
+        <briefdescription>
+<para>Dispatch an event and notify when all handlers have completed. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Event to dispatch </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>completion</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Completion callback </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp/event_router.h" line="502" column="6" bodyfile="include/dpp/event_router.h" bodystart="502" bodyend="508"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1a6cb1a37fce0778d18db0104b2e61b9f4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
@@ -523,7 +649,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="695" column="7" bodyfile="include/dpp/event_router.h" bodystart="695" bodyend="698"/>
+        <location file="include/dpp/event_router.h" line="732" column="7" bodyfile="include/dpp/event_router.h" bodystart="732" bodyend="735"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1abab35ab0fc1efe0057b69ff7bbd485ab" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
@@ -555,7 +681,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="544" column="7" bodyfile="include/dpp/event_router.h" bodystart="544" bodyend="555"/>
+        <location file="include/dpp/event_router.h" line="581" column="7" bodyfile="include/dpp/event_router.h" bodystart="581" bodyend="592"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1a98f8bb07280138a21bbdd2348912da5b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type></type>
@@ -587,7 +713,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="564" column="1" bodyfile="include/dpp/event_router.h" bodystart="564" bodyend="566"/>
+        <location file="include/dpp/event_router.h" line="601" column="1" bodyfile="include/dpp/event_router.h" bodystart="601" bodyend="603"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1a2223cf644fac6d4ab67b59236af4e63c" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>auto</type>
@@ -615,7 +741,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="532" column="7" bodyfile="include/dpp/event_router.h" bodystart="532" bodyend="534"/>
+        <location file="include/dpp/event_router.h" line="569" column="7" bodyfile="include/dpp/event_router.h" bodystart="569" bodyend="571"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1a1abf0dab2344fad5d1ce20d79c87dac0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
@@ -653,7 +779,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="583" column="15"/>
+        <location file="include/dpp/event_router.h" line="620" column="15"/>
       </memberdef>
       <memberdef kind="function" id="classdpp_1_1event__router__t_1a16c2527f66c8b74e5c0678ace4fa549e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
@@ -699,7 +825,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/dpp/event_router.h" line="503" column="6" bodyfile="include/dpp/event_router.h" bodystart="503" bodyend="509"/>
+        <location file="include/dpp/event_router.h" line="540" column="6" bodyfile="include/dpp/event_router.h" bodystart="540" bodyend="546"/>
       </memberdef>
       </sectiondef>
     <briefdescription>
@@ -738,12 +864,14 @@
 </parameterlist>
 </para>
     </detaileddescription>
-    <location file="include/dpp/event_router.h" line="200" column="11" bodyfile="include/dpp/event_router.h" bodystart="200" bodyend="699"/>
+    <location file="include/dpp/event_router.h" line="200" column="11" bodyfile="include/dpp/event_router.h" bodystart="200" bodyend="736"/>
     <listofallmembers>
       <member refid="classdpp_1_1event__router__t_1a636ce010bc662fd3d8c93a538786fc07" prot="public" virt="non-virtual"><scope>dpp::event_router_t</scope><name>attach</name></member>
       <member refid="classdpp_1_1event__router__t_1ae83e7b537ef2c5a087e13257aac4e73d" prot="protected" virt="non-virtual"><scope>dpp::event_router_t</scope><name>attach_awaiter</name></member>
       <member refid="classdpp_1_1event__router__t_1a8099d8f317b52a9e9a2e5c6b248a73a3" prot="public" virt="non-virtual"><scope>dpp::event_router_t</scope><name>call</name></member>
       <member refid="classdpp_1_1event__router__t_1a36d1120fa6ea95b44bd34cdf8cdcf9d4" prot="public" virt="non-virtual"><scope>dpp::event_router_t</scope><name>call</name></member>
+      <member refid="classdpp_1_1event__router__t_1a78e37ac57440305dfb5c3d084aa28249" prot="public" virt="non-virtual"><scope>dpp::event_router_t</scope><name>call_with_completion</name></member>
+      <member refid="classdpp_1_1event__router__t_1a8cfe1fd89586911f461d6182dd7a5dc9" prot="public" virt="non-virtual"><scope>dpp::event_router_t</scope><name>call_with_completion</name></member>
       <member refid="classdpp_1_1event__router__t_1a93941955d9d15030232a5aaa08bb9afa" prot="private" virt="non-virtual"><scope>dpp::event_router_t</scope><name>cluster</name></member>
       <member refid="classdpp_1_1event__router__t_1a5c5ae452ad768011f34e295bb23d7fc5" prot="private" virt="non-virtual"><scope>dpp::event_router_t</scope><name>coro_awaiters</name></member>
       <member refid="classdpp_1_1event__router__t_1a271c8f75b9e62eec183aa1504b79cf4c" prot="private" virt="non-virtual"><scope>dpp::event_router_t</scope><name>coro_mutex</name></member>
@@ -756,8 +884,8 @@
       <member refid="classdpp_1_1event__router__t_1a1107be84d807d1289234c33da3eb93e9" prot="private" virt="non-virtual"><scope>dpp::event_router_t</scope><name>event_handler_abi_t</name></member>
       <member refid="classdpp_1_1event__router__t_1aecfb2ae531c9da6a8002f8c7cfda25fb" prot="private" virt="non-virtual"><scope>dpp::event_router_t</scope><name>event_handler_t</name></member>
       <member refid="classdpp_1_1event__router__t_1a5ead27e7e608a86b4622021fddb384c3" prot="public" virt="non-virtual"><scope>dpp::event_router_t</scope><name>event_router_t</name></member>
-      <member refid="classdpp_1_1event__router__t_1a493534366b5897f60f37c61b9faf454e" prot="protected" virt="non-virtual"><scope>dpp::event_router_t</scope><name>handle</name></member>
-      <member refid="classdpp_1_1event__router__t_1a7870d7eac66020245fa0b35b12852147" prot="protected" virt="non-virtual"><scope>dpp::event_router_t</scope><name>handle_coro</name></member>
+      <member refid="classdpp_1_1event__router__t_1a996ff59403ad0e14dae1eae511fa8327" prot="protected" virt="non-virtual"><scope>dpp::event_router_t</scope><name>handle</name></member>
+      <member refid="classdpp_1_1event__router__t_1a22f0212ee34a6e27f8a240199492ece2" prot="protected" virt="non-virtual"><scope>dpp::event_router_t</scope><name>handle_coro</name></member>
       <member refid="classdpp_1_1event__router__t_1a9c7ea2aa22b81b8e44712e78959ee367" prot="private" virt="non-virtual"><scope>dpp::event_router_t</scope><name>mutex</name></member>
       <member refid="classdpp_1_1event__router__t_1a98f8bb07280138a21bbdd2348912da5b" prot="public" virt="non-virtual"><scope>dpp::event_router_t</scope><name>operator bool</name></member>
       <member refid="classdpp_1_1event__router__t_1a2223cf644fac6d4ab67b59236af4e63c" prot="public" virt="non-virtual"><scope>dpp::event_router_t</scope><name>operator co_await</name></member>

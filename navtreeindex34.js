@@ -1,5 +1,16 @@
 var NAVTREEINDEX34 =
 {
+"namespacedpp_1_1unicode__emoji.html#a137495c2101a51233e96863e9f2169f2":[9,0,0,7,316],
+"namespacedpp_1_1unicode__emoji.html#a137f6f5db7891a0abd28e3d6f83e0ca9":[9,0,0,7,5192],
+"namespacedpp_1_1unicode__emoji.html#a1388b1fc91efa228f1b28699575067d1":[9,0,0,7,5529],
+"namespacedpp_1_1unicode__emoji.html#a1398d969a28f2ff71e2d87dce9b5c380":[9,0,0,7,4447],
+"namespacedpp_1_1unicode__emoji.html#a13a8ee9ed7d05e7c409a3f56d77f0a9c":[9,0,0,7,3209],
+"namespacedpp_1_1unicode__emoji.html#a13bff67b663f6a19d057d22ca5b44108":[9,0,0,7,4838],
+"namespacedpp_1_1unicode__emoji.html#a13c55f398aaafed460550aecf435a167":[9,0,0,7,123],
+"namespacedpp_1_1unicode__emoji.html#a13d0a46069cff21cebe749ef60e0388e":[9,0,0,7,1668],
+"namespacedpp_1_1unicode__emoji.html#a13d791f0afefd455fa9c5565b790fea4":[9,0,0,7,4563],
+"namespacedpp_1_1unicode__emoji.html#a13e137548a9408bc6d4a0e72e80218eb":[9,0,0,7,5564],
+"namespacedpp_1_1unicode__emoji.html#a13e51f8fa428d7d80ac3dc9e74c48d7d":[9,0,0,7,5315],
 "namespacedpp_1_1unicode__emoji.html#a13e6c4928cc8ef73e16a275bc5d33487":[9,0,0,7,3458],
 "namespacedpp_1_1unicode__emoji.html#a13ed6ee6c3df9c5a419b63bf83bbc67c":[9,0,0,7,5630],
 "namespacedpp_1_1unicode__emoji.html#a13f1a6ecfb7b19efdc06429aba20022e":[9,0,0,7,1705],
@@ -238,16 +249,5 @@ var NAVTREEINDEX34 =
 "namespacedpp_1_1unicode__emoji.html#a1e486bd7e1de69533f28a0f70b75d17a":[9,0,0,7,4490],
 "namespacedpp_1_1unicode__emoji.html#a1e61c8bb8ff6a60e9f71aca3e67b66eb":[9,0,0,7,4430],
 "namespacedpp_1_1unicode__emoji.html#a1e7cdf68884a819b95d77adc3c1796d0":[9,0,0,7,5426],
-"namespacedpp_1_1unicode__emoji.html#a1e94efbb3388068d32d4a897466416f2":[9,0,0,7,2710],
-"namespacedpp_1_1unicode__emoji.html#a1ea1cd965b8419dec8f87a81d4747f29":[9,0,0,7,276],
-"namespacedpp_1_1unicode__emoji.html#a1ea8a3a56a73c2f0b54260b73d19f8b7":[9,0,0,7,1596],
-"namespacedpp_1_1unicode__emoji.html#a1ec112ec9ef25cf4296ecd65ff7bb52b":[9,0,0,7,1298],
-"namespacedpp_1_1unicode__emoji.html#a1ec5582b6590e6d773298be5b2e65aed":[9,0,0,7,5356],
-"namespacedpp_1_1unicode__emoji.html#a1ecc27fa8ffc3a4c116907361036986f":[9,0,0,7,2775],
-"namespacedpp_1_1unicode__emoji.html#a1ecedd5858efeaaadeafec7d52060c71":[9,0,0,7,2007],
-"namespacedpp_1_1unicode__emoji.html#a1ee1a7738237030a1737fa633313b599":[9,0,0,7,4918],
-"namespacedpp_1_1unicode__emoji.html#a1ee3a71e74575588c21be1d3dcc132b1":[9,0,0,7,1988],
-"namespacedpp_1_1unicode__emoji.html#a1ee7d6615ed3475183fa0897279718af":[9,0,0,7,1712],
-"namespacedpp_1_1unicode__emoji.html#a1f0e341abc6abc5a7ef769ca1ee2e44e":[9,0,0,7,4882],
-"namespacedpp_1_1unicode__emoji.html#a1f0f8df79408988977126183114f8b18":[9,0,0,7,5033]
+"namespacedpp_1_1unicode__emoji.html#a1e94efbb3388068d32d4a897466416f2":[9,0,0,7,2710]
 };
